@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-11-29T17:13:23.294Z",
+  "generatedAt": "2026-11-29T23:10:28.006Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1479,
+  "pendingSeo": 1474,
   "channelCounts": {
-    "wiki": 397,
-    "pending": 356,
-    "online": 726
+    "pending": 349,
+    "online": 724,
+    "wiki": 401
   },
   "fastClassCounts": {
-    "wiki:pending": 397,
-    "pending:pending": 356,
-    "online:pending": 726
+    "pending:pending": 349,
+    "online:pending": 724,
+    "wiki:pending": 401
   },
   "strategicCounts": {
-    "wiki:0": 385,
-    "pending:0": 349,
-    "online:2": 12,
+    "pending:0": 342,
     "online:3": 1,
-    "online:1": 569,
-    "wiki:1": 12,
-    "online:0": 144,
+    "online:1": 566,
+    "wiki:0": 393,
+    "online:2": 11,
+    "wiki:1": 8,
+    "online:0": 146,
     "pending:1": 7
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 572
+      "count": 571
     },
     {
       "id": "itch-newest-web",
-      "count": 571
+      "count": 570
     },
     {
       "id": "itch-new-feed",
@@ -37,31 +37,31 @@
     },
     {
       "id": "steam-upcoming",
-      "count": 366
+      "count": 371
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 278
+      "count": 282
     },
     {
       "id": "trends-rising-7d",
-      "count": 274
+      "count": 261
     },
     {
       "id": "trends-rising-30d",
-      "count": 194
+      "count": 187
     },
     {
       "id": "github-html5-games",
-      "count": 134
+      "count": 135
     },
     {
       "id": "github-game",
-      "count": 134
+      "count": 135
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 113
+      "count": 109
     },
     {
       "id": "steam-upcoming-wishlist",
@@ -69,43 +69,43 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 103
+      "count": 99
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 82
+      "count": 79
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 70
-    },
-    {
-      "id": "trends-rising-30d-horror-game",
       "count": 65
     },
     {
       "id": "hn-showhn",
-      "count": 63
+      "count": 64
+    },
+    {
+      "id": "trends-rising-30d-horror-game",
+      "count": 62
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 52
+      "count": 51
     },
     {
       "id": "press-new",
-      "count": 31
+      "count": 30
     },
     {
       "id": "alphabetagamer",
-      "count": 29
+      "count": 28
     },
     {
       "id": "itch-new-popular-web",
-      "count": 16
+      "count": 15
     },
     {
       "id": "itch-popular",
-      "count": 16
+      "count": 15
     },
     {
       "id": "armorgames-new",
@@ -113,27 +113,27 @@
     },
     {
       "id": "itch-featured-feed",
-      "count": 9
+      "count": 8
     },
     {
       "id": "itch-featured",
-      "count": 9
-    },
-    {
-      "id": "steam-latest-indie",
-      "count": 9
-    },
-    {
-      "id": "steam-new",
-      "count": 9
+      "count": 8
     },
     {
       "id": "steam-popular-new",
-      "count": 7
+      "count": 6
+    },
+    {
+      "id": "steam-latest-indie",
+      "count": 6
+    },
+    {
+      "id": "steam-new",
+      "count": 6
     },
     {
       "id": "steam-top-wishlist",
-      "count": 5
+      "count": 4
     },
     {
       "id": "newgrounds-daily-top",
@@ -164,14 +164,6 @@
       "count": 1
     },
     {
-      "id": "crazygames-new",
-      "count": 1
-    },
-    {
-      "id": "y8-new",
-      "count": 1
-    },
-    {
       "id": "poki-new",
       "count": 1
     }
@@ -198,39 +190,22 @@
       ]
     },
     {
-      "name": "Voxplode: Destruction Sim",
+      "name": "Живая библиотека (Living Library)",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
+      "discoveryScore": 17,
+      "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
       "strategicCount": 2,
-      "sourceCount": 2,
+      "sourceCount": 5,
       "sourceIds": [
-        "crazygames-new",
-        "y8-new"
-      ]
-    },
-    {
-      "name": "Of The World",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 12,
-      "strategicCount": 2,
-      "sourceCount": 6,
-      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
         "itch-new-popular-web",
-        "itch-popular",
-        "itch-featured-feed",
-        "itch-featured",
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d"
+        "itch-popular"
       ]
     },
     {
@@ -423,30 +398,6 @@
       ]
     },
     {
-      "name": "backrooms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 10,
-      "sourceIds": [
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "trends-rising-30d-horror-game",
-        "trends-rising-30d",
-        "github-html5-games",
-        "github-game",
-        "itch-newest-web",
-        "itch-new",
-        "alphabetagamer",
-        "press-new"
-      ]
-    },
-    {
       "name": "Trees Hate You",
       "channel": "online",
       "fastClass": "pending",
@@ -484,26 +435,6 @@
         "steam-upcoming-indie",
         "steam-popular-new",
         "steam-popular-new-indie"
-      ]
-    },
-    {
-      "name": "Ragdoll sandbox",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 6,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d"
       ]
     },
     {
@@ -580,6 +511,23 @@
       ]
     },
     {
+      "name": "Close Call",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
       "name": "Tempestade de Meteoros",
       "channel": "online",
       "fastClass": "pending",
@@ -610,6 +558,159 @@
       "sourceIds": [
         "itch-newest-web",
         "itch-new"
+      ]
+    },
+    {
+      "name": "423:Locked",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Collapse",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Beneath the Streetlights",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Dwarfstone Tycoon",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Godstitch",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "N3ON H00K",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Beer-Duel 2000",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "PAPER TIDE",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Behind The Hat",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     },
     {
@@ -902,148 +1003,6 @@
       ]
     },
     {
-      "name": "HyperRemake V2",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Chico: Space Panic",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Skull Merge",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "The Unwritten Sea",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Playrooms",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new",
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d"
-      ]
-    },
-    {
-      "name": "Horror Simulator",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "D.U.B.B.I.O",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Arcane Abyss",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-upcoming-wishlist",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
       "name": "Football Referee Life Simulator 26",
       "channel": "wiki",
       "fastClass": "pending",
@@ -1063,14 +1022,32 @@
       ]
     },
     {
-      "name": "Just Take Me to My Floor!",
+      "name": "Corporate Simulator",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 16,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 6,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "BumperMania",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
