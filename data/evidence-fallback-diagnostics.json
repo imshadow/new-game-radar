@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-11-30T04:13:03.673Z",
+  "generatedAt": "2026-11-30T15:23:31.081Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1492,
+  "pendingSeo": 1502,
   "channelCounts": {
-    "pending": 350,
-    "online": 738,
-    "wiki": 404
+    "pending": 347,
+    "wiki": 422,
+    "online": 733
   },
   "fastClassCounts": {
-    "pending:pending": 350,
-    "online:pending": 738,
-    "wiki:pending": 404
+    "pending:pending": 347,
+    "wiki:pending": 422,
+    "online:pending": 733
   },
   "strategicCounts": {
-    "pending:0": 343,
+    "pending:0": 340,
+    "wiki:1": 15,
     "online:3": 1,
-    "online:0": 147,
-    "online:2": 11,
-    "online:1": 579,
-    "wiki:0": 392,
-    "wiki:1": 12,
+    "online:0": 136,
+    "online:2": 12,
+    "online:1": 584,
+    "wiki:0": 407,
     "pending:1": 7
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 583
+      "count": 587
     },
     {
       "id": "itch-newest-web",
-      "count": 582
+      "count": 586
     },
     {
       "id": "itch-new-feed",
-      "count": 577
+      "count": 580
     },
     {
       "id": "steam-upcoming",
-      "count": 374
+      "count": 391
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 282
+      "count": 297
     },
     {
       "id": "trends-rising-7d",
-      "count": 267
+      "count": 264
     },
     {
       "id": "trends-rising-30d",
-      "count": 190
+      "count": 186
     },
     {
       "id": "github-html5-games",
-      "count": 137
+      "count": 127
     },
     {
       "id": "github-game",
-      "count": 137
+      "count": 127
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 113
+      "count": 111
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 106
+      "count": 108
     },
     {
       "id": "trends-rising-7d-horror-game",
@@ -73,11 +73,11 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 82
+      "count": 79
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 65
+      "count": 64
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -85,11 +85,11 @@
     },
     {
       "id": "hn-showhn",
-      "count": 63
+      "count": 64
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 50
+      "count": 49
     },
     {
       "id": "press-new",
@@ -108,15 +108,15 @@
       "count": 15
     },
     {
-      "id": "armorgames-new",
-      "count": 11
-    },
-    {
       "id": "steam-latest-indie",
-      "count": 10
+      "count": 12
     },
     {
       "id": "steam-new",
+      "count": 12
+    },
+    {
+      "id": "armorgames-new",
       "count": 10
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 6
+      "count": 8
     },
     {
       "id": "steam-top-wishlist",
@@ -137,18 +137,18 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 3
+      "count": 4
     },
     {
       "id": "newgrounds-top",
-      "count": 3
-    },
-    {
-      "id": "steam-feed-topsellers",
-      "count": 2
+      "count": 4
     },
     {
       "id": "indiegamesplus",
+      "count": 2
+    },
+    {
+      "id": "steam-feed-topsellers",
       "count": 2
     },
     {
@@ -161,6 +161,14 @@
     },
     {
       "id": "steam-popular-new-indie",
+      "count": 1
+    },
+    {
+      "id": "y8-new",
+      "count": 1
+    },
+    {
+      "id": "lagged-new",
       "count": 1
     },
     {
@@ -187,6 +195,22 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Habibi Doll Care",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "y8-new",
+        "lagged-new"
       ]
     },
     {
@@ -248,25 +272,6 @@
       ]
     },
     {
-      "name": "Mine and Refine Incremental",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "Your Other Half",
       "channel": "online",
       "fastClass": "pending",
@@ -294,6 +299,25 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Mine and Refine Incremental",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -553,6 +577,24 @@
       ]
     },
     {
+      "name": "Hanafuda Solitaire",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 11,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
       "name": "Tempestade de Meteoros",
       "channel": "online",
       "fastClass": "pending",
@@ -586,7 +628,7 @@
       ]
     },
     {
-      "name": "Lumberjack vs Birds",
+      "name": "Night Tow: Last Bus",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -603,7 +645,24 @@
       ]
     },
     {
-      "name": "TapTap",
+      "name": "Infinite Life",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "KineticPulse",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -620,24 +679,7 @@
       ]
     },
     {
-      "name": "SMKN 21 Simulator",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 12,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Terrarium",
+      "name": "Wizards",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -654,24 +696,7 @@
       ]
     },
     {
-      "name": "The Last Shift (Sprint 2)",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 7,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Lights Off",
+      "name": "Facet Friends",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -688,24 +713,7 @@
       ]
     },
     {
-      "name": "Sprint 2 – 3D Maze",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Night Escape",
+      "name": "Gridiron GM",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -722,24 +730,7 @@
       ]
     },
     {
-      "name": "光锥猎手 Light-Cone Hunter",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Crates in Concert",
+      "name": "The Spare Key",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -756,58 +747,7 @@
       ]
     },
     {
-      "name": "423:Locked",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Collapse",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Beneath the Streetlights",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Dwarfstone Tycoon",
+      "name": "Keen Minds Daily",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -824,24 +764,7 @@
       ]
     },
     {
-      "name": "Godstitch",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "N3ON H00K",
+      "name": "Shan-Shan Holy Night / シャンシャンホーリーナイト",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -858,24 +781,7 @@
       ]
     },
     {
-      "name": "Beer-Duel 2000",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "PAPER TIDE",
+      "name": "Bhaag Bandar",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -892,14 +798,14 @@
       ]
     },
     {
-      "name": "Behind The Hat",
+      "name": "Tidy Pop",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 10,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 6,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -909,20 +815,37 @@
       ]
     },
     {
-      "name": "Merge Drop: Cozy Fruit Merging Puzzle",
+      "name": "Odd Hallway",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 10,
       "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 3,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
         "itch-newest-web",
         "itch-new",
         "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Orion Blue",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
       ]
     },
     {
@@ -945,43 +868,7 @@
       ]
     },
     {
-      "name": "Jester`s Anger",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Pixel Sky Waystation",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Iris's Idle Log",
+      "name": "Who A Meme I?",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -999,7 +886,25 @@
       ]
     },
     {
-      "name": "Koishi’s Fishing Journal",
+      "name": "Carnival Stand Simulator",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 19,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Pulp Friction",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1017,7 +922,7 @@
       ]
     },
     {
-      "name": "Zombie Day Protocol",
+      "name": "Crystal Core",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1035,7 +940,7 @@
       ]
     },
     {
-      "name": "Esper Overload",
+      "name": "Desktop Divinity",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1053,7 +958,7 @@
       ]
     },
     {
-      "name": "hamstyping!",
+      "name": "GrimKeep",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1064,10 +969,117 @@
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Destruction Snake",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
         "steam-upcoming-indie",
         "steam-upcoming",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Restaurant Rush Together",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Paid Parking Simulator",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 20,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Goobies 2",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 11,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 1,
+      "sourceIds": [
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "krillion",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 0,
+      "sourceCount": 8,
+      "sourceIds": [
+        "trends-rising-7d-indie-game",
+        "trends-rising-7d",
+        "github-html5-games",
+        "github-game",
+        "trends-rising-30d-indie-game",
+        "trends-rising-30d",
+        "trends-rising-7d-horror-game",
+        "trends-rising-30d-horror-game"
+      ]
+    },
+    {
+      "name": "Two Player Fighting Game",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 0,
+      "sourceCount": 2,
+      "sourceIds": [
+        "github-html5-games",
+        "github-game"
       ]
     }
   ]
