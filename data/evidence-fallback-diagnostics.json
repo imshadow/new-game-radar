@@ -1,100 +1,100 @@
 {
-  "generatedAt": "2026-12-02T02:18:00.910Z",
+  "generatedAt": "2026-12-03T00:32:32.900Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1548,
+  "pendingSeo": 1587,
   "channelCounts": {
-    "wiki": 479,
-    "online": 738,
-    "pending": 331
+    "pending": 314,
+    "online": 753,
+    "wiki": 520
   },
   "fastClassCounts": {
-    "wiki:pending": 479,
-    "online:pending": 738,
-    "pending:pending": 331
+    "pending:pending": 314,
+    "online:pending": 753,
+    "wiki:pending": 520
   },
   "strategicCounts": {
-    "wiki:1": 22,
+    "pending:0": 307,
+    "online:1": 563,
+    "wiki:1": 33,
     "wiki:2": 1,
     "online:3": 1,
-    "online:1": 568,
-    "pending:0": 324,
-    "online:0": 157,
-    "online:2": 12,
-    "wiki:0": 456,
+    "online:2": 10,
+    "wiki:0": 486,
+    "online:0": 179,
     "pending:1": 7
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 567
+      "count": 559
     },
     {
       "id": "itch-newest-web",
-      "count": 566
+      "count": 558
     },
     {
       "id": "itch-new-feed",
-      "count": 560
+      "count": 555
     },
     {
       "id": "steam-upcoming",
-      "count": 440
+      "count": 476
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 349
+      "count": 385
     },
     {
       "id": "trends-rising-7d",
-      "count": 253
-    },
-    {
-      "id": "trends-rising-30d",
-      "count": 170
+      "count": 241
     },
     {
       "id": "github-html5-games",
-      "count": 144
+      "count": 164
     },
     {
       "id": "github-game",
-      "count": 144
+      "count": 164
+    },
+    {
+      "id": "trends-rising-30d",
+      "count": 163
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 115
+      "count": 116
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 103
+      "count": 100
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 99
+      "count": 91
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 72
-    },
-    {
-      "id": "hn-showhn",
-      "count": 64
+      "count": 67
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 63
+      "count": 61
+    },
+    {
+      "id": "hn-showhn",
+      "count": 60
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 55
+      "count": 54
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 48
+      "count": 47
     },
     {
       "id": "press-new",
-      "count": 31
+      "count": 32
     },
     {
       "id": "alphabetagamer",
@@ -105,6 +105,18 @@
       "count": 20
     },
     {
+      "id": "steam-latest-indie",
+      "count": 20
+    },
+    {
+      "id": "steam-new",
+      "count": 20
+    },
+    {
+      "id": "armorgames-new",
+      "count": 16
+    },
+    {
       "id": "itch-new-popular-web",
       "count": 14
     },
@@ -113,16 +125,12 @@
       "count": 14
     },
     {
-      "id": "armorgames-new",
-      "count": 14
+      "id": "newgrounds-daily-top",
+      "count": 10
     },
     {
-      "id": "steam-latest-indie",
-      "count": 9
-    },
-    {
-      "id": "steam-new",
-      "count": 9
+      "id": "newgrounds-top",
+      "count": 10
     },
     {
       "id": "itch-featured-feed",
@@ -133,44 +141,20 @@
       "count": 9
     },
     {
-      "id": "newgrounds-daily-top",
-      "count": 9
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 9
-    },
-    {
       "id": "steam-popular-new-indie",
       "count": 7
     },
     {
       "id": "steam-top-wishlist",
-      "count": 5
+      "count": 3
     },
     {
       "id": "steam-feed-topsellers",
-      "count": 5
+      "count": 3
     },
     {
       "id": "indiegamesplus",
-      "count": 2
-    },
-    {
-      "id": "newgrounds-latest",
-      "count": 1
-    },
-    {
-      "id": "newgrounds-new",
-      "count": 1
-    },
-    {
-      "id": "y8-new",
-      "count": 1
-    },
-    {
-      "id": "lagged-new",
-      "count": 1
+      "count": 3
     },
     {
       "id": "gog-new-arrivals",
@@ -178,6 +162,14 @@
     },
     {
       "id": "gog-new",
+      "count": 1
+    },
+    {
+      "id": "newgrounds-latest",
+      "count": 1
+    },
+    {
+      "id": "newgrounds-new",
       "count": 1
     },
     {
@@ -207,22 +199,6 @@
       ]
     },
     {
-      "name": "Vesper Survival Mod",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 2,
-      "sourceIds": [
-        "y8-new",
-        "lagged-new"
-      ]
-    },
-    {
       "name": "Of The World",
       "channel": "online",
       "fastClass": "pending",
@@ -240,6 +216,25 @@
         "itch-featured",
         "trends-rising-7d-itch-io",
         "trends-rising-7d"
+      ]
+    },
+    {
+      "name": "AIdle",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -395,43 +390,6 @@
       ]
     },
     {
-      "name": "東方勘艶陥 ～ Glossy Quagmire",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Musgoria: Guardians of the Valley",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 7,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "backrooms",
       "channel": "online",
       "fastClass": "pending",
@@ -456,23 +414,43 @@
       ]
     },
     {
-      "name": "Book Nook",
+      "name": "Put Out The Sun",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 20,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 0,
+      "nameRisk": 5,
       "strategicCount": 2,
       "sourceCount": 6,
       "sourceIds": [
-        "steam-upcoming-wishlist",
+        "steam-upcoming-indie",
         "steam-upcoming",
         "steam-popular-new",
         "steam-latest-indie",
         "steam-new",
         "steam-popular-new-indie"
+      ]
+    },
+    {
+      "name": "every last grain",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 6,
+      "sourceIds": [
+        "trends-rising-7d-itch-io",
+        "trends-rising-7d",
+        "trends-rising-30d-itch-io",
+        "trends-rising-30d",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -575,7 +553,7 @@
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 13,
+      "discoveryScore": 11,
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
@@ -585,24 +563,6 @@
         "itch-newest-web",
         "itch-new",
         "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Hanafuda Solitaire",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 11,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "steam-latest-indie",
-        "steam-new"
       ]
     },
     {
@@ -623,304 +583,62 @@
       ]
     },
     {
-      "name": "Testgame",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 11,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 2,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new"
-      ]
-    },
-    {
-      "name": "Firefly Jar · 萤火虫罐子",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "NEON PAWNSHOP (네온 전당포)",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Wipe Art · 擦亮名画",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Way To Heaven",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Trubo Trumpf",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Clara",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Slow Tidy · 慢慢整理",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "World Country",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Playrooms",
+      "name": "Barotrauma - Home & Harbor Expansion",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 20,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 5,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Blind Descent",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 5,
       "sourceIds": [
         "steam-upcoming-wishlist",
         "steam-upcoming",
         "steam-popular-new",
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d"
+        "gog-new-arrivals",
+        "gog-new"
       ]
     },
     {
-      "name": "CRYMELIGHT",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-popular-new",
-        "steam-popular-new-indie"
-      ]
-    },
-    {
-      "name": "Clear the Snow",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new",
-        "steam-popular-new-indie"
-      ]
-    },
-    {
-      "name": "Figure Drawing Garden",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new",
-        "steam-popular-new-indie"
-      ]
-    },
-    {
-      "name": "SCRAPSCRAP",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Hela: of Mice & Magic",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-top-wishlist",
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 18,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-top-wishlist",
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-feed-topsellers",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "AMEN: The Quiet Exodus",
+      "name": "Mini Monuments",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 19,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 5,
+      "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 4,
+      "sourceCount": 5,
       "sourceIds": [
-        "steam-upcoming-indie",
+        "steam-upcoming-wishlist",
         "steam-upcoming",
+        "steam-upcoming-indie",
         "steam-latest-indie",
         "steam-new"
       ]
     },
     {
-      "name": "CatSitter - Remastered",
+      "name": "Little Outside",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -938,7 +656,62 @@
       ]
     },
     {
-      "name": "Head Miner",
+      "name": "Apple Crumble",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 19,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 5,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-upcoming-indie",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Stay Lit",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 19,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Sneaker Store Simulator",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Pack it! Part-Time Master",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -946,6 +719,168 @@
       "platforms": 0,
       "browserPlayable": false,
       "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Skiing Red",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Little St. Files Mayhem",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Deep Space Observatory",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Horde Reapers",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Cats Around Us: Yarn Ball",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "We Have a Robot Problem",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 4,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Fishing Fever",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Pistara",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "The Attic: A Mystery Puzzle Game",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 12,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
@@ -974,18 +909,64 @@
       ]
     },
     {
-      "name": "Grand Theft Auto V Enhanced",
+      "name": "Keyframes",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 13,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 0,
+      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 2,
       "sourceIds": [
-        "steam-feed-topsellers",
+        "steam-popular-new",
+        "steam-popular-new-indie"
+      ]
+    },
+    {
+      "name": "Roll for Order: Sort Every Set!",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 3,
+      "strategicCount": 1,
+      "sourceCount": 1,
+      "sourceIds": [
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Cranked",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 1,
+      "sourceIds": [
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Tears of Metal",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 11,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 2,
+      "sourceIds": [
+        "steam-popular-new-indie",
         "steam-popular-new"
       ]
     },
@@ -1060,22 +1041,6 @@
       ]
     },
     {
-      "name": "Best Physics Sandbox Game 20261129 0300",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 12,
-      "strategicCount": 0,
-      "sourceCount": 2,
-      "sourceIds": [
-        "github-html5-games",
-        "github-game"
-      ]
-    },
-    {
       "name": "Backgammon",
       "channel": "online",
       "fastClass": "pending",
@@ -1091,6 +1056,38 @@
         "github-game",
         "steam-latest-indie",
         "steam-new"
+      ]
+    },
+    {
+      "name": "Best Two Player Fighting Game 20261129 1200",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 8,
+      "strategicCount": 0,
+      "sourceCount": 2,
+      "sourceIds": [
+        "github-html5-games",
+        "github-game"
+      ]
+    },
+    {
+      "name": "Best Physics Sandbox Game 20261129 0300",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 12,
+      "strategicCount": 0,
+      "sourceCount": 2,
+      "sourceIds": [
+        "github-html5-games",
+        "github-game"
       ]
     }
   ]
