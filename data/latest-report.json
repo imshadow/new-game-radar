@@ -1,58 +1,58 @@
 {
-  "scannedAt": "2026-12-04T01:28:52.397Z",
+  "scannedAt": "2026-12-04T13:37:02.452Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 515,
+  "totalAdded": 441,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 35
+      "added": 36
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 16
+      "added": 10
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 36
+      "added": 34
     },
     {
       "ok": true,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
       "total": 10,
-      "added": 2
+      "added": 0
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 34
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 50
+      "added": 37
     },
     {
       "ok": true,
       "sourceId": "steam-latest-indie",
       "sourceName": "Steam 最新独立游戏",
       "total": 50,
-      "added": 49
+      "added": 48
     },
     {
       "ok": true,
@@ -73,7 +73,7 @@
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 8
+      "added": 10
     },
     {
       "ok": true,
@@ -87,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 57
+      "added": 46
     },
     {
       "ok": false,
@@ -100,21 +100,21 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 2
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "armorgames-new",
       "sourceName": "Armor Games 首页推荐",
-      "total": 47,
-      "added": 26
+      "total": 49,
+      "added": 23
     },
     {
       "ok": true,
       "sourceId": "steam-upcoming-wishlist",
       "sourceName": "Steam 热门即将推出",
       "total": 50,
-      "added": 50
+      "added": 39
     },
     {
       "ok": true,
@@ -131,24 +131,25 @@
       "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "alphabetagamer",
       "sourceName": "Alpha Beta Gamer",
-      "error": "fetch failed"
+      "total": 30,
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "hn-showhn",
       "sourceName": "Hacker News Show HN 游戏",
-      "total": 28,
-      "added": 2
+      "total": 33,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "github-html5-games",
       "sourceName": "GitHub 新建 HTML5 游戏仓库",
-      "total": 45,
-      "added": 42
+      "total": 47,
+      "added": 44
     },
     {
       "ok": true,
@@ -161,22 +162,22 @@
       "ok": true,
       "sourceId": "steam-popular-new-indie",
       "sourceName": "Steam 独立游戏热门新发行",
-      "total": 41,
-      "added": 34
+      "total": 42,
+      "added": 18
     },
     {
       "ok": true,
       "sourceId": "indiegamesplus",
       "sourceName": "IndieGamesPlus",
       "total": 9,
-      "added": 0
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "gog-new-arrivals",
       "sourceName": "GOG 新上架游戏",
-      "total": 38,
-      "added": 3
+      "total": 37,
+      "added": 0
     },
     {
       "ok": false,
@@ -203,10 +204,11 @@
       "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "error": "Unexpected token '<', \"<html lang\"... is not valid JSON"
+      "total": 15,
+      "added": 12
     },
     {
       "ok": false,
@@ -226,41 +228,41 @@
     "blocked": 5,
     "abortedAfter": 5,
     "skipped": false,
-    "blockedUntil": "2026-12-04T07:29:30.822Z"
+    "blockedUntil": "2026-12-04T19:37:37.064Z"
   },
   "fastModelVersion": 3,
-  "fastPassedCount": 202,
+  "fastPassedCount": 204,
   "fastWatchCount": 440,
-  "fastRejectedCount": 721,
+  "fastRejectedCount": 716,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
   "youtubeErrors": 0,
-  "trendsVerified": 1,
-  "trendErrors": 19,
+  "trendsVerified": 7,
+  "trendErrors": 13,
   "trendBatchRan": true,
   "trendQueueSize": 20,
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 1140,
-  "trendEligibleCount": 160,
-  "trendPendingCount": 73,
-  "trendValidatedCount": 156,
-  "risingCount": 34,
+  "seoPassedCount": 1137,
+  "trendEligibleCount": 161,
+  "trendPendingCount": 77,
+  "trendValidatedCount": 157,
+  "risingCount": 33,
   "globalRisingCount": 4,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
-    "page": 6,
-    "watch": 812,
+    "page": 7,
+    "watch": 816,
     "reject": 42,
-    "pending": 2139,
+    "pending": 2134,
     "error": 1
   },
   "trendProvider": "google-trends-api",
   "trendProviderCounts": {
-    "google-trends-api": 156
+    "google-trends-api": 157
   },
   "serpApiConfigured": false,
   "serpApiUsage": {
@@ -275,7 +277,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-04T01:28:50.879Z",
+    "checkedAt": "2026-12-04T13:37:00.843Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -294,7 +296,7 @@
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
     "serper+autocomplete": 709,
-    "evidence-fallback": 638,
+    "evidence-fallback": 647,
     "duckduckgo+autocomplete": 38
   },
   "seoClassificationCounts": {
@@ -348,16 +350,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1440,
-    "wiki": 1220,
-    "pending": 340
+    "online": 1448,
+    "wiki": 1225,
+    "pending": 327
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
-    "prepare": 7,
-    "watch": 21,
-    "weak": 1192
+    "prepare": 3,
+    "watch": 19,
+    "weak": 1203
   },
   "serperVerification": {
     "rushMode": true,
@@ -406,7 +408,7 @@
         "quotaStopped": true
       }
     },
-    "ranAt": "2026-12-04T01:32:30.500Z"
+    "ranAt": "2026-12-04T13:41:02.363Z"
   },
   "seoErrorCandidates": 1,
   "serperConfiguredSlots": 3,
@@ -447,52 +449,64 @@
         "lastError": null
       }
     },
-    "updatedAt": "2026-12-04T01:32:30.499Z"
+    "updatedAt": "2026-12-04T13:41:02.362Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1637,
-    "eligibleCount": 22,
-    "queueSize": 22,
-    "verified": 22,
+    "pendingCount": 1640,
+    "eligibleCount": 34,
+    "queueSize": 34,
+    "verified": 34,
     "channelVerified": {
       "online": 4,
-      "wiki": 18,
+      "wiki": 30,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 6,
-      "watch": 2,
-      "weak": 14,
+      "pass": 5,
+      "watch": 7,
+      "weak": 22,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Dumpster Gang",
-      "HUNGER",
       "backrooms",
-      "DRAGON QUEST MONSTERS: The Withered World",
       "krillion",
-      "Rayman Legends Retold",
       "every last grain",
-      "Thief: The Dark Project Remastered",
+      "Dirt Town",
       "Of The World",
-      "Fantasy Blacksmith Simulator",
-      "Quadrillion Carrots",
       "Witchbrook",
-      "Corner Cutters",
-      "Debauchery & Magic",
-      "Dinghai: The Ocean Pillar",
-      "Waltz and Jam",
-      "PowerWash Simulator 2 - Barbie™ Pack",
-      "Aeterna Lucis",
-      "Spellraid",
-      "Slot Crawler",
-      "Milo",
-      "Walk Hero"
+      "Farmed & Dangerous",
+      "SHADOW WAR",
+      "Hist Maker: ReMake",
+      "Tether and Talon",
+      "Chumacho Jones",
+      "Seoul Zombie City",
+      "Tilemancer",
+      "Et le grain mourut",
+      "ODD HAUL",
+      "PLANETOON",
+      "Cultivation Realm: Card Survival",
+      "The Aether Project TD",
+      "Sea Beast Odyssey",
+      "Fishy Business",
+      "Board Kingdom",
+      "Bleeding Nightmare | 血に染まる悪夢",
+      "Brokie",
+      "Maths Pals",
+      "COLONY 2",
+      "KittenRush",
+      "Goblinfall: Defend Da Fort",
+      "Yukinite Depths",
+      "NOSTRIL ROYALE",
+      "Desktop Doodle",
+      "Wove",
+      "REAL GO: Go Game (Baduk · Weiqi)",
+      "Ready or Not: The Fifth Gate",
+      "Room Movers"
     ],
-    "ranAt": "2026-12-04T01:32:31.160Z"
+    "ranAt": "2026-12-04T13:41:03.124Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -514,10 +528,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-04T01:32:32.254Z"
+    "ranAt": "2026-12-04T13:41:04.310Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-04T01:32:32.306Z",
+    "checkedAt": "2026-12-04T13:41:04.363Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -574,7 +588,7 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-04T01:32:32.431Z"
+    "updatedAt": "2026-12-04T13:41:04.467Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
@@ -587,7 +601,7 @@
     },
     "wiki": {
       "validated": 77,
-      "rising": 14,
+      "rising": 13,
       "recommended": 0
     },
     "pending": {
@@ -627,16 +641,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 353,
-      "wiki": 616
+      "online": 361,
+      "wiki": 622
     },
     "pendingByTier": {
-      "strong": 96,
-      "secondary": 338,
-      "strategic": 535
+      "strong": 99,
+      "secondary": 345,
+      "strategic": 539
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-04T01:32:33.069Z"
+    "ranAt": "2026-12-04T13:41:05.142Z"
   }
 }
