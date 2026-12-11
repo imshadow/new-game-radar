@@ -1,128 +1,128 @@
 {
-  "generatedAt": "2026-12-11T04:25:33.866Z",
+  "generatedAt": "2026-12-11T21:26:55.421Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1636,
+  "pendingSeo": 1657,
   "channelCounts": {
-    "pending": 325,
-    "wiki": 601,
-    "online": 710
+    "pending": 339,
+    "wiki": 630,
+    "online": 688
   },
   "fastClassCounts": {
-    "pending:pending": 325,
-    "wiki:pending": 601,
-    "online:pending": 710
+    "pending:pending": 339,
+    "wiki:pending": 630,
+    "online:pending": 688
   },
   "strategicCounts": {
-    "pending:0": 317,
-    "wiki:1": 27,
+    "pending:0": 331,
+    "wiki:1": 31,
     "wiki:2": 1,
+    "online:1": 458,
     "online:3": 1,
-    "wiki:0": 573,
-    "online:1": 500,
-    "online:0": 200,
-    "online:2": 9,
+    "wiki:0": 598,
+    "online:0": 218,
+    "online:2": 11,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 564
+      "count": 587
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 481
+      "count": 500
     },
     {
       "id": "itch-new",
-      "count": 480
+      "count": 454
     },
     {
       "id": "itch-newest-web",
-      "count": 479
+      "count": 453
     },
     {
       "id": "itch-new-feed",
-      "count": 477
+      "count": 451
     },
     {
       "id": "trends-rising-7d",
-      "count": 243
+      "count": 250
     },
     {
       "id": "github-html5-games",
-      "count": 183
+      "count": 200
     },
     {
       "id": "github-game",
-      "count": 183
+      "count": 200
     },
     {
       "id": "trends-rising-30d",
-      "count": 168
+      "count": 173
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 124
+      "count": 134
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 111
+      "count": 115
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 92
+      "count": 97
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 79
+      "count": 81
     },
     {
       "id": "hn-showhn",
-      "count": 59
+      "count": 66
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 57
+      "count": 59
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 54
+      "count": 53
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 39
+      "count": 40
     },
     {
       "id": "press-new",
-      "count": 31
+      "count": 38
     },
     {
       "id": "alphabetagamer",
-      "count": 29
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 27
-    },
-    {
-      "id": "itch-popular",
-      "count": 27
-    },
-    {
-      "id": "steam-popular-new",
-      "count": 21
-    },
-    {
-      "id": "armorgames-new",
-      "count": 18
+      "count": 35
     },
     {
       "id": "steam-latest-indie",
-      "count": 12
+      "count": 20
     },
     {
       "id": "steam-new",
-      "count": 12
+      "count": 20
+    },
+    {
+      "id": "armorgames-new",
+      "count": 19
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 18
+    },
+    {
+      "id": "itch-new-popular-web",
+      "count": 14
+    },
+    {
+      "id": "itch-popular",
+      "count": 14
     },
     {
       "id": "itch-featured-feed",
@@ -141,11 +141,11 @@
       "count": 10
     },
     {
-      "id": "steam-popular-new-indie",
+      "id": "steam-top-wishlist",
       "count": 5
     },
     {
-      "id": "steam-top-wishlist",
+      "id": "steam-popular-new-indie",
       "count": 3
     },
     {
@@ -154,7 +154,7 @@
     },
     {
       "id": "indiegamesplus",
-      "count": 2
+      "count": 3
     },
     {
       "id": "newgrounds-latest",
@@ -162,6 +162,10 @@
     },
     {
       "id": "newgrounds-new",
+      "count": 1
+    },
+    {
+      "id": "y8-new",
       "count": 1
     },
     {
@@ -195,6 +199,24 @@
       ]
     },
     {
+      "name": "GALAXICAT",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "y8-new"
+      ]
+    },
+    {
       "name": "Trauma lab",
       "channel": "online",
       "fastClass": "pending",
@@ -215,6 +237,25 @@
         "trends-rising-7d",
         "trends-rising-30d-itch-io",
         "trends-rising-30d"
+      ]
+    },
+    {
+      "name": "FNAF Rewritten: 87 Animatronic Maintenance & Camera Sim",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 3,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -393,24 +434,41 @@
       ]
     },
     {
-      "name": "SEND MORE MEN",
+      "name": "MMOS: MMO Simulator",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 20,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 0,
+      "nameRisk": 6,
       "strategicCount": 2,
-      "sourceCount": 7,
+      "sourceCount": 6,
       "sourceIds": [
         "steam-upcoming-wishlist",
         "steam-upcoming",
-        "steam-upcoming-indie",
         "steam-popular-new",
         "steam-latest-indie",
         "steam-new",
         "steam-popular-new-indie"
+      ]
+    },
+    {
+      "name": "My Own Hero Party",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 14,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -600,143 +658,7 @@
       ]
     },
     {
-      "name": "Corvus",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Star in the Shadows",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Pitch Panic: 3D Soccer Shooting",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 4,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "La Vuelta 1986: Below the Radar",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Weird GP",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Ember Walker",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Tiggerville Racing",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "One Billion Ducks",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Quickdrive",
+      "name": "DeCube",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -744,24 +666,6 @@
       "platforms": 0,
       "browserPlayable": false,
       "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-popular-new",
-        "steam-popular-new-indie"
-      ]
-    },
-    {
-      "name": "DataCenter Tycoon",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 5,
       "sourceIds": [
@@ -773,112 +677,111 @@
       ]
     },
     {
-      "name": "Airsoft Online",
+      "name": "Flightline: Airline Sim",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Dragon's Brew",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Geareo",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "PAWSHOT",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Kiosco Simulator",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 19,
       "platforms": 0,
       "browserPlayable": false,
       "nameRisk": 9,
       "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "SNOWBALLZ",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
         "steam-upcoming-wishlist",
         "steam-upcoming",
-        "steam-popular-new",
-        "steam-popular-new-indie"
+        "steam-latest-indie",
+        "steam-new"
       ]
     },
     {
-      "name": "Citystate Metropolis",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Meltdown Crew",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "10 Million Pixels",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Cash & Stash: A Vaultkeeper Story",
+      "name": "HITLER BACKROOMS",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 19,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 4,
+      "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 5,
+      "sourceCount": 4,
       "sourceIds": [
         "steam-upcoming-wishlist",
         "steam-upcoming",
-        "steam-upcoming-indie",
         "steam-latest-indie",
         "steam-new"
       ]
     },
     {
-      "name": "Sisyphus Inc.",
+      "name": "Desktop Drill",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -896,36 +799,18 @@
       ]
     },
     {
-      "name": "Norselings",
+      "name": "JMT -DUeL-",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 19,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 5,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
         "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "SUSPECIES",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
         "steam-upcoming",
         "steam-latest-indie",
         "steam-new"
@@ -950,14 +835,14 @@
       ]
     },
     {
-      "name": "My Little Secret",
+      "name": "Factory Time",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 16,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 6,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
@@ -968,7 +853,7 @@
       ]
     },
     {
-      "name": "Army Factory",
+      "name": "Pigeon Agents",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -986,14 +871,14 @@
       ]
     },
     {
-      "name": "Sortman",
+      "name": "Pawn Shop Tycoon",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 16,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 5,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
@@ -1004,7 +889,25 @@
       ]
     },
     {
-      "name": "Not My Dad",
+      "name": "Tearable Choices",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "HOLD THE COOP!",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1012,6 +915,114 @@
       "platforms": 0,
       "browserPlayable": false,
       "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Crafty Marbles",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Meowsical Nights: Cat Music Puzzles",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 8,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "ODD EXIT",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Holiday Decorator",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Dumpster Diving Simulator",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "ThrottleWave: Powerboats",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
@@ -1038,14 +1049,29 @@
       ]
     },
     {
-      "name": "Inn Over Your Head",
+      "name": "Hold The Mine",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 13,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 5,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 1,
+      "sourceIds": [
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Hoop Land",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 1,
       "sourceIds": [
@@ -1072,24 +1098,6 @@
         "trends-rising-30d",
         "trends-rising-7d-horror-game",
         "trends-rising-30d-horror-game"
-      ]
-    },
-    {
-      "name": "Air Hockey",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 18,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 0,
-      "sourceCount": 4,
-      "sourceIds": [
-        "github-html5-games",
-        "github-game",
-        "itch-new-feed",
-        "itch-new"
       ]
     }
   ]
