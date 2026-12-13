@@ -1,91 +1,99 @@
 {
-  "generatedAt": "2026-12-12T11:34:16.735Z",
+  "generatedAt": "2026-12-13T03:22:15.085Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1639,
+  "pendingSeo": 1643,
   "channelCounts": {
-    "pending": 344,
-    "wiki": 617,
-    "online": 678
+    "wiki": 615,
+    "online": 681,
+    "pending": 347
   },
   "fastClassCounts": {
-    "pending:pending": 344,
-    "wiki:pending": 617,
-    "online:pending": 678
+    "wiki:pending": 615,
+    "online:pending": 681,
+    "pending:pending": 347
   },
   "strategicCounts": {
-    "pending:0": 336,
-    "wiki:0": 594,
-    "wiki:1": 23,
-    "online:1": 461,
+    "wiki:1": 22,
+    "online:1": 442,
+    "online:2": 8,
+    "pending:0": 339,
+    "wiki:0": 593,
     "online:3": 1,
-    "online:0": 206,
-    "online:2": 10,
+    "online:0": 230,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 577
+      "count": 556
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 492
+      "count": 469
     },
     {
       "id": "itch-new",
-      "count": 457
+      "count": 408
     },
     {
       "id": "itch-newest-web",
-      "count": 456
+      "count": 407
     },
     {
       "id": "itch-new-feed",
-      "count": 454
+      "count": 405
     },
     {
       "id": "trends-rising-7d",
-      "count": 252
+      "count": 250
     },
     {
       "id": "github-html5-games",
-      "count": 188
+      "count": 212
     },
     {
       "id": "github-game",
-      "count": 188
+      "count": 212
     },
     {
       "id": "trends-rising-30d",
-      "count": 177
+      "count": 180
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 132
+      "count": 128
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 116
+      "count": 118
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 98
+      "count": 93
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 83
+      "count": 86
     },
     {
       "id": "hn-showhn",
-      "count": 69
+      "count": 73
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 60
+      "count": 59
     },
     {
       "id": "trends-rising-7d-itch-io",
       "count": 53
+    },
+    {
+      "id": "itch-new-popular-web",
+      "count": 42
+    },
+    {
+      "id": "itch-popular",
+      "count": 42
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -93,11 +101,15 @@
     },
     {
       "id": "press-new",
-      "count": 39
+      "count": 38
     },
     {
       "id": "alphabetagamer",
       "count": 36
+    },
+    {
+      "id": "steam-top-wishlist",
+      "count": 19
     },
     {
       "id": "armorgames-new",
@@ -105,23 +117,15 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 18
-    },
-    {
-      "id": "steam-new",
-      "count": 18
-    },
-    {
-      "id": "itch-new-popular-web",
       "count": 14
     },
     {
-      "id": "itch-popular",
+      "id": "steam-new",
       "count": 14
     },
     {
       "id": "steam-popular-new",
-      "count": 10
+      "count": 13
     },
     {
       "id": "itch-featured-feed",
@@ -133,14 +137,14 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 9
+      "count": 7
     },
     {
       "id": "newgrounds-top",
-      "count": 9
+      "count": 7
     },
     {
-      "id": "steam-top-wishlist",
+      "id": "steam-popular-new-indie",
       "count": 4
     },
     {
@@ -149,10 +153,6 @@
     },
     {
       "id": "indiegamesplus",
-      "count": 3
-    },
-    {
-      "id": "steam-popular-new-indie",
       "count": 2
     },
     {
@@ -331,44 +331,6 @@
       ]
     },
     {
-      "name": "SACRAMENT 2007",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "Mine and Refine Incremental",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 15,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "The Wormchelor: A Dating Show for Worms",
       "channel": "online",
       "fastClass": "pending",
@@ -411,24 +373,6 @@
       ]
     },
     {
-      "name": "My Own Hero Party",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 14,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
       "name": "every last grain",
       "channel": "online",
       "fastClass": "pending",
@@ -444,6 +388,24 @@
         "trends-rising-7d",
         "trends-rising-30d-itch-io",
         "trends-rising-30d",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "My Own Hero Party",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 14,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -768,7 +730,177 @@
       ]
     },
     {
-      "name": "Carpet Daddy",
+      "name": "もしあの時ＡＩがあれば vol.1",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Legends of Eternity",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Little Red Riding Hood Action Platformer",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Vehicles Hate You",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Vampire: Blood Hunt",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Orbita",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Kitchen 3D",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Salaysay: The Second Toll",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "En Route!",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Bardcore-o-Matic",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Drunken Goddess Reflux",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -777,36 +909,22 @@
       "browserPlayable": false,
       "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 5,
+      "sourceCount": 10,
       "sourceIds": [
         "steam-upcoming-wishlist",
         "steam-upcoming",
+        "steam-top-wishlist",
         "steam-upcoming-indie",
         "steam-popular-new",
-        "steam-popular-new-indie"
+        "steam-popular-new-indie",
+        "trends-rising-30d-indie-game",
+        "trends-rising-30d",
+        "trends-rising-7d-indie-game",
+        "trends-rising-7d"
       ]
     },
     {
-      "name": "GEARSMITH",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-upcoming-indie",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Necro-Matcher",
+      "name": "Anomaly Planet",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -815,55 +933,34 @@
       "browserPlayable": false,
       "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 5,
+      "sourceCount": 4,
       "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
         "steam-upcoming-indie",
+        "steam-upcoming",
         "steam-latest-indie",
         "steam-new"
       ]
     },
     {
-      "name": "Skeletal Heroes: Attack of the Slimes",
+      "name": "PewPew Live 2",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 19,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 17,
+      "nameRisk": 6,
       "strategicCount": 1,
-      "sourceCount": 5,
+      "sourceCount": 4,
       "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
         "steam-upcoming-indie",
+        "steam-upcoming",
         "steam-latest-indie",
         "steam-new"
       ]
     },
     {
-      "name": "天平游戏2 Inner Scales 2",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-upcoming-indie",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "General Jeon",
+      "name": "Sweetheart, We're Infested",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -872,36 +969,16 @@
       "browserPlayable": false,
       "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 5,
+      "sourceCount": 4,
       "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
         "steam-upcoming-indie",
+        "steam-upcoming",
         "steam-latest-indie",
         "steam-new"
       ]
     },
     {
-      "name": "Nanjing Massacre: John Rabe's Diary",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-upcoming-indie",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "UNDIVIDED",
+      "name": "Pinsolvent",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -912,21 +989,21 @@
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
-        "steam-upcoming-wishlist",
+        "steam-upcoming-indie",
         "steam-upcoming",
         "steam-latest-indie",
         "steam-new"
       ]
     },
     {
-      "name": "Seedborne Chronicle",
+      "name": "Ash of the Covenant",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 19,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 0,
+      "nameRisk": 9,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
@@ -955,61 +1032,7 @@
       ]
     },
     {
-      "name": "Dice Mice",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Jiuyou: Scroll of the Netherworld",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 7,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Pet Ferris Wheel Arena",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "BONKABIND",
+      "name": "Bonkaboo",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1027,32 +1050,14 @@
       ]
     },
     {
-      "name": "Brave Bastion",
+      "name": "Duckload",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 16,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Gaslamp Cases 11: The Haunting of Fogley Manor",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 14,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 7,
+      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
@@ -1076,28 +1081,6 @@
       "sourceIds": [
         "steam-feed-topsellers",
         "steam-popular-new"
-      ]
-    },
-    {
-      "name": "krillion",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 0,
-      "sourceCount": 8,
-      "sourceIds": [
-        "trends-rising-7d-indie-game",
-        "trends-rising-7d",
-        "github-html5-games",
-        "github-game",
-        "trends-rising-30d-indie-game",
-        "trends-rising-30d",
-        "trends-rising-7d-horror-game",
-        "trends-rising-30d-horror-game"
       ]
     }
   ]
