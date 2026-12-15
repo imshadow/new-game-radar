@@ -1,75 +1,76 @@
 {
-  "generatedAt": "2026-12-14T08:21:04.133Z",
+  "generatedAt": "2026-12-15T05:18:25.505Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1659,
+  "pendingSeo": 1657,
   "channelCounts": {
-    "wiki": 574,
-    "online": 694,
-    "pending": 391
+    "wiki": 563,
+    "pending": 407,
+    "online": 687
   },
   "fastClassCounts": {
-    "wiki:pending": 574,
-    "online:pending": 694,
-    "pending:pending": 391
+    "wiki:pending": 563,
+    "pending:pending": 407,
+    "online:pending": 687
   },
   "strategicCounts": {
-    "wiki:1": 48,
-    "online:1": 406,
-    "pending:0": 383,
-    "wiki:0": 526,
+    "wiki:1": 38,
+    "pending:0": 399,
+    "wiki:0": 524,
+    "wiki:2": 1,
+    "online:1": 370,
     "online:2": 6,
     "online:3": 1,
-    "online:0": 281,
+    "online:0": 310,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 490
+      "count": 509
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 403
+      "count": 412
     },
     {
       "id": "itch-new",
-      "count": 400
+      "count": 401
     },
     {
       "id": "itch-new-feed",
-      "count": 397
+      "count": 399
     },
     {
       "id": "itch-newest-web",
-      "count": 348
+      "count": 325
     },
     {
       "id": "github-html5-games",
-      "count": 263
+      "count": 291
     },
     {
       "id": "github-game",
-      "count": 263
+      "count": 291
     },
     {
       "id": "trends-rising-7d",
-      "count": 244
+      "count": 234
     },
     {
       "id": "trends-rising-30d",
-      "count": 176
+      "count": 172
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 128
+      "count": 141
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 115
+      "count": 113
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 90
+      "count": 84
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -81,51 +82,59 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 59
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 58
-    },
-    {
-      "id": "itch-popular",
-      "count": 58
+      "count": 56
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 54
+      "count": 52
     },
     {
-      "id": "steam-latest-indie",
+      "id": "itch-new-popular-web",
       "count": 43
     },
     {
-      "id": "steam-new",
+      "id": "itch-popular",
       "count": 43
     },
     {
       "id": "press-new",
-      "count": 41
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
       "count": 40
     },
     {
-      "id": "alphabetagamer",
+      "id": "trends-rising-30d-itch-io",
       "count": 39
     },
     {
-      "id": "steam-top-wishlist",
-      "count": 20
+      "id": "alphabetagamer",
+      "count": 38
+    },
+    {
+      "id": "steam-latest-indie",
+      "count": 28
+    },
+    {
+      "id": "steam-new",
+      "count": 28
     },
     {
       "id": "armorgames-new",
-      "count": 19
+      "count": 20
     },
     {
       "id": "steam-popular-new",
-      "count": 10
+      "count": 16
+    },
+    {
+      "id": "newgrounds-daily-top",
+      "count": 12
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 12
+    },
+    {
+      "id": "steam-top-wishlist",
+      "count": 11
     },
     {
       "id": "itch-featured-feed",
@@ -136,16 +145,8 @@
       "count": 10
     },
     {
-      "id": "newgrounds-daily-top",
-      "count": 10
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 10
-    },
-    {
       "id": "steam-popular-new-indie",
-      "count": 3
+      "count": 6
     },
     {
       "id": "steam-feed-topsellers",
@@ -332,6 +333,26 @@
         "itch-new",
         "alphabetagamer",
         "press-new"
+      ]
+    },
+    {
+      "name": "Standard Procedures",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 6,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new",
+        "steam-latest-indie",
+        "steam-new",
+        "steam-popular-new-indie"
       ]
     },
     {
@@ -774,159 +795,6 @@
       ]
     },
     {
-      "name": "Little Red Riding Hood Action Platformer",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Vehicles Hate You",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Vampire: Blood Hunt",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Salaysay: The Second Toll",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Bardcore-o-Matic",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "BEAM RIOT",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Encore!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "消すな！深夜のCSV仕分けバイト",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Salaysay: The Circuit",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
       "name": "Drunken Goddess Reflux",
       "channel": "wiki",
       "fastClass": "pending",
@@ -952,7 +820,77 @@
       ]
     },
     {
-      "name": "Billard Masters Legacy",
+      "name": "Salt and Soil: A Frontier Family Sim",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "A Place for Hue",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 5,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-upcoming-indie",
+        "steam-popular-new",
+        "steam-popular-new-indie"
+      ]
+    },
+    {
+      "name": "The Serena Villa Files",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Dropnauts",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-popular-new"
+      ]
+    },
+    {
+      "name": "Deadwood Contingency",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -970,7 +908,7 @@
       ]
     },
     {
-      "name": "Mystic Cleaver",
+      "name": "Zombie Swarm Defense",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -979,17 +917,16 @@
       "browserPlayable": false,
       "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 5,
+      "sourceCount": 4,
       "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
         "steam-upcoming-indie",
+        "steam-upcoming",
         "steam-latest-indie",
         "steam-new"
       ]
     },
     {
-      "name": "Slotline: Slot Car Incremental",
+      "name": "Blink and Die Replay",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1007,7 +944,25 @@
       ]
     },
     {
-      "name": "Bang! Bang! Loot!",
+      "name": "HAIGLA",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 19,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Two Ants",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1025,14 +980,32 @@
       ]
     },
     {
-      "name": "The Ludic Wound",
+      "name": "Mingle",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 19,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 6,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Witch War 1",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 20,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
@@ -1043,14 +1016,14 @@
       ]
     },
     {
-      "name": "Sort The Lot",
+      "name": "Ogrewhelmed",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
+      "discoveryScore": 16,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 6,
+      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
@@ -1061,14 +1034,50 @@
       ]
     },
     {
-      "name": "Protect Your Postcode \"Rockmen From Mars\"",
+      "name": "Click Clock",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
+      "discoveryScore": 16,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 3,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Elf Raid!",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Big Pig Dig",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
