@@ -1,60 +1,59 @@
 {
-  "generatedAt": "2026-12-16T01:14:48.194Z",
+  "generatedAt": "2026-12-16T12:25:41.026Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1662,
+  "pendingSeo": 1651,
   "channelCounts": {
-    "wiki": 557,
-    "online": 713,
-    "pending": 392
+    "wiki": 560,
+    "online": 696,
+    "pending": 395
   },
   "fastClassCounts": {
-    "wiki:pending": 557,
-    "online:pending": 713,
-    "pending:pending": 392
+    "wiki:pending": 560,
+    "online:pending": 696,
+    "pending:pending": 395
   },
   "strategicCounts": {
-    "wiki:1": 36,
-    "online:1": 372,
+    "wiki:1": 56,
+    "online:1": 360,
+    "pending:0": 385,
+    "wiki:0": 504,
     "online:2": 5,
-    "pending:0": 382,
-    "wiki:0": 520,
     "online:3": 1,
-    "wiki:2": 1,
-    "online:0": 335,
+    "online:0": 330,
     "pending:1": 10
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 500
+      "count": 469
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 404
+      "count": 375
     },
     {
       "id": "itch-new",
-      "count": 384
+      "count": 368
     },
     {
       "id": "itch-new-feed",
-      "count": 382
-    },
-    {
-      "id": "itch-newest-web",
-      "count": 325
+      "count": 366
     },
     {
       "id": "github-html5-games",
-      "count": 316
+      "count": 311
     },
     {
       "id": "github-game",
-      "count": 316
+      "count": 311
+    },
+    {
+      "id": "itch-newest-web",
+      "count": 310
     },
     {
       "id": "trends-rising-7d",
-      "count": 239
+      "count": 242
     },
     {
       "id": "trends-rising-30d",
@@ -62,31 +61,31 @@
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 144
+      "count": 136
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 112
+      "count": 114
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 89
+      "count": 90
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 81
+      "count": 82
     },
     {
       "id": "hn-showhn",
-      "count": 70
+      "count": 69
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 56
+      "count": 54
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 53
+      "count": 52
     },
     {
       "id": "itch-new-popular-web",
@@ -97,32 +96,36 @@
       "count": 47
     },
     {
+      "id": "steam-latest-indie",
+      "count": 46
+    },
+    {
+      "id": "steam-new",
+      "count": 46
+    },
+    {
+      "id": "press-new",
+      "count": 43
+    },
+    {
       "id": "trends-rising-30d-itch-io",
       "count": 41
     },
     {
-      "id": "press-new",
-      "count": 40
-    },
-    {
       "id": "alphabetagamer",
-      "count": 38
-    },
-    {
-      "id": "steam-latest-indie",
-      "count": 24
-    },
-    {
-      "id": "steam-new",
-      "count": 24
+      "count": 41
     },
     {
       "id": "armorgames-new",
       "count": 20
     },
     {
+      "id": "steam-top-wishlist",
+      "count": 19
+    },
+    {
       "id": "steam-popular-new",
-      "count": 18
+      "count": 14
     },
     {
       "id": "itch-featured-feed",
@@ -133,24 +136,20 @@
       "count": 12
     },
     {
-      "id": "steam-top-wishlist",
+      "id": "newgrounds-daily-top",
       "count": 11
     },
     {
-      "id": "newgrounds-daily-top",
-      "count": 8
-    },
-    {
       "id": "newgrounds-top",
-      "count": 8
+      "count": 11
     },
     {
       "id": "steam-feed-topsellers",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-popular-new-indie",
-      "count": 6
+      "count": 4
     },
     {
       "id": "indiegamesplus",
@@ -314,24 +313,6 @@
         "itch-new",
         "alphabetagamer",
         "press-new"
-      ]
-    },
-    {
-      "name": "Beatblock",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 2,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-popular-new",
-        "steam-latest-indie",
-        "steam-new",
-        "steam-popular-new-indie"
       ]
     },
     {
@@ -794,23 +775,6 @@
       ]
     },
     {
-      "name": "Fiscalto - A Corporate RPG",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
       "name": "Sorry about your house",
       "channel": "online",
       "fastClass": "pending",
@@ -845,6 +809,36 @@
       ]
     },
     {
+      "name": "Splash Rivals",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 9,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 1,
+      "sourceIds": [
+        "lagged-new"
+      ]
+    },
+    {
+      "name": "Master Chess",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 9,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 1,
+      "sourceIds": [
+        "poki-new"
+      ]
+    },
+    {
       "name": "Drunken Goddess Reflux",
       "channel": "wiki",
       "fastClass": "pending",
@@ -871,14 +865,14 @@
       ]
     },
     {
-      "name": "American Truck Simulator - Road Trip: RAM & Dodge",
+      "name": "Sanitarium Enhanced",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 20,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 5,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -888,73 +882,14 @@
       ]
     },
     {
-      "name": "Sandcastle",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-upcoming-indie",
-        "steam-popular-new",
-        "steam-popular-new-indie"
-      ]
-    },
-    {
-      "name": "suzy says",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 8,
-      "sourceIds": [
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "trends-rising-7d-itch-io",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d",
-        "trends-rising-30d-horror-game",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Defilade",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-top-wishlist",
-        "steam-popular-new"
-      ]
-    },
-    {
-      "name": "Deforest a Planet",
+      "name": "Hardpack Rally",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 19,
       "platforms": 0,
       "browserPlayable": false,
-      "nameRisk": 6,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 5,
       "sourceIds": [
@@ -966,7 +901,7 @@
       ]
     },
     {
-      "name": "Act Normal",
+      "name": "PROJECT SENA",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -974,6 +909,25 @@
       "platforms": 0,
       "browserPlayable": false,
       "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 5,
+      "sourceIds": [
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-upcoming-indie",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Psst!",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 19,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 5,
       "sourceIds": [
@@ -1003,43 +957,7 @@
       ]
     },
     {
-      "name": "Snowed In",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "House of Wheels Idle",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Cosmo Leap",
+      "name": "Void Demolition Co.",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1057,7 +975,7 @@
       ]
     },
     {
-      "name": "I Have Bingo But Cannot Scream",
+      "name": "Starfall Samurai",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1075,7 +993,7 @@
       ]
     },
     {
-      "name": "Tutsak",
+      "name": "Gulovacka",
       "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
@@ -1083,6 +1001,78 @@
       "platforms": 0,
       "browserPlayable": false,
       "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Mind My Mines",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Swornhand",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Parallax Blue",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
+        "steam-latest-indie",
+        "steam-new"
+      ]
+    },
+    {
+      "name": "Kingdom Cometh",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 16,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 4,
       "sourceIds": [
