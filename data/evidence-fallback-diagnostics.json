@@ -1,63 +1,63 @@
 {
-  "generatedAt": "2026-12-17T15:26:57.610Z",
+  "generatedAt": "2026-12-17T20:01:35.575Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1608,
+  "pendingSeo": 1583,
   "channelCounts": {
-    "wiki": 526,
-    "pending": 353,
-    "online": 729
+    "pending": 342,
+    "online": 714,
+    "wiki": 527
   },
   "fastClassCounts": {
-    "wiki:pending": 526,
-    "pending:pending": 353,
-    "online:pending": 729
+    "pending:pending": 342,
+    "online:pending": 714,
+    "wiki:pending": 527
   },
   "strategicCounts": {
-    "wiki:0": 472,
-    "wiki:1": 54,
-    "pending:0": 343,
-    "online:1": 371,
-    "online:2": 6,
+    "pending:0": 332,
+    "online:1": 359,
     "online:3": 1,
-    "online:0": 351,
+    "wiki:1": 50,
+    "wiki:0": 477,
+    "online:0": 349,
+    "online:2": 5,
     "pending:1": 10
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 451
-    },
-    {
-      "id": "itch-new",
-      "count": 364
-    },
-    {
-      "id": "itch-new-feed",
-      "count": 362
+      "count": 453
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 354
+      "count": 351
     },
     {
-      "id": "itch-newest-web",
+      "id": "itch-new",
       "count": 350
     },
     {
+      "id": "itch-new-feed",
+      "count": 349
+    },
+    {
+      "id": "itch-newest-web",
+      "count": 348
+    },
+    {
       "id": "github-html5-games",
-      "count": 330
+      "count": 327
     },
     {
       "id": "github-game",
-      "count": 330
+      "count": 327
     },
     {
       "id": "trends-rising-7d",
-      "count": 241
+      "count": 237
     },
     {
       "id": "trends-rising-30d",
-      "count": 174
+      "count": 169
     },
     {
       "id": "steam-upcoming-wishlist",
@@ -65,59 +65,51 @@
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 114
+      "count": 112
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 89
+      "count": 87
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 82
+      "count": 80
     },
     {
       "id": "hn-showhn",
-      "count": 70
+      "count": 71
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 54
+      "count": 52
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 53
-    },
-    {
-      "id": "press-new",
-      "count": 45
+      "count": 51
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 44
+      "count": 42
     },
     {
-      "id": "steam-latest-indie",
-      "count": 44
-    },
-    {
-      "id": "steam-new",
-      "count": 44
+      "id": "press-new",
+      "count": 42
     },
     {
       "id": "alphabetagamer",
-      "count": 43
+      "count": 41
+    },
+    {
+      "id": "steam-latest-indie",
+      "count": 40
+    },
+    {
+      "id": "steam-new",
+      "count": 40
     },
     {
       "id": "armorgames-new",
       "count": 22
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 19
-    },
-    {
-      "id": "itch-popular",
-      "count": 19
     },
     {
       "id": "steam-popular-new",
@@ -132,24 +124,32 @@
       "count": 12
     },
     {
+      "id": "itch-new-popular-web",
+      "count": 9
+    },
+    {
+      "id": "itch-popular",
+      "count": 9
+    },
+    {
       "id": "newgrounds-daily-top",
-      "count": 11
+      "count": 9
     },
     {
       "id": "newgrounds-top",
-      "count": 11
+      "count": 9
     },
     {
       "id": "steam-top-wishlist",
-      "count": 10
+      "count": 8
     },
     {
       "id": "steam-feed-topsellers",
-      "count": 6
+      "count": 5
     },
     {
       "id": "steam-popular-new-indie",
-      "count": 4
+      "count": 3
     },
     {
       "id": "newgrounds-latest",
@@ -160,15 +160,15 @@
       "count": 2
     },
     {
-      "id": "indiegamesplus",
-      "count": 2
-    },
-    {
       "id": "lagged-new",
       "count": 1
     },
     {
       "id": "poki-new",
+      "count": 1
+    },
+    {
+      "id": "indiegamesplus",
       "count": 1
     }
   ],
@@ -191,29 +191,6 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Trauma lab",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 9,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d"
       ]
     },
     {
@@ -310,30 +287,6 @@
       ]
     },
     {
-      "name": "backrooms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 10,
-      "sourceIds": [
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "trends-rising-30d-horror-game",
-        "trends-rising-30d",
-        "github-html5-games",
-        "github-game",
-        "itch-newest-web",
-        "itch-new",
-        "alphabetagamer",
-        "press-new"
-      ]
-    },
-    {
       "name": "Minato",
       "channel": "online",
       "fastClass": "pending",
@@ -348,26 +301,6 @@
         "steam-upcoming-wishlist",
         "steam-upcoming",
         "steam-upcoming-indie",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "every last grain",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 6,
-      "sourceIds": [
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -1014,66 +947,105 @@
       ]
     },
     {
-      "name": "Drunken Goddess Reflux",
-      "channel": "wiki",
+      "name": "Outpost Grid",
+      "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
       "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 12,
+      "sourceCount": 3,
       "sourceIds": [
-        "steam-upcoming-wishlist",
-        "steam-upcoming",
-        "steam-top-wishlist",
-        "steam-upcoming-indie",
-        "steam-popular-new",
-        "steam-popular-new-indie",
-        "trends-rising-30d-indie-game",
-        "trends-rising-30d",
-        "trends-rising-7d-indie-game",
-        "trends-rising-7d",
-        "trends-rising-7d-itch-io",
-        "steam-feed-topsellers"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     },
     {
-      "name": "GLIDE",
-      "channel": "wiki",
+      "name": "Pour & Sort",
+      "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Düz Okey",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "LICKED",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
       "nameRisk": 5,
       "strategicCount": 1,
-      "sourceCount": 5,
+      "sourceCount": 3,
       "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-upcoming-wishlist",
-        "steam-latest-indie",
-        "steam-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     },
     {
-      "name": "さくらいろプリズム Beyond the Bloom",
-      "channel": "wiki",
+      "name": "Caramel (Bunny)",
+      "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 6,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 4,
+      "sourceCount": 3,
       "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Tidy Diary",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     }
   ]
