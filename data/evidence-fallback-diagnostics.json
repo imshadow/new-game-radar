@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-17T20:01:35.575Z",
+  "generatedAt": "2026-12-17T23:37:58.470Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1583,
+  "pendingSeo": 1572,
   "channelCounts": {
-    "pending": 342,
-    "online": 714,
-    "wiki": 527
+    "wiki": 518,
+    "online": 712,
+    "pending": 342
   },
   "fastClassCounts": {
-    "pending:pending": 342,
-    "online:pending": 714,
-    "wiki:pending": 527
+    "wiki:pending": 518,
+    "online:pending": 712,
+    "pending:pending": 342
   },
   "strategicCounts": {
-    "pending:0": 332,
-    "online:1": 359,
+    "wiki:0": 475,
+    "online:1": 362,
+    "pending:0": 333,
+    "wiki:1": 43,
     "online:3": 1,
-    "wiki:1": 50,
-    "wiki:0": 477,
-    "online:0": 349,
+    "online:0": 344,
     "online:2": 5,
-    "pending:1": 10
+    "pending:1": 9
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 453
-    },
-    {
-      "id": "steam-upcoming-indie",
-      "count": 351
+      "count": 440
     },
     {
       "id": "itch-new",
+      "count": 352
+    },
+    {
+      "id": "itch-newest-web",
       "count": 350
     },
     {
@@ -40,40 +40,40 @@
       "count": 349
     },
     {
-      "id": "itch-newest-web",
-      "count": 348
+      "id": "steam-upcoming-indie",
+      "count": 339
     },
     {
       "id": "github-html5-games",
-      "count": 327
+      "count": 325
     },
     {
       "id": "github-game",
-      "count": 327
+      "count": 325
     },
     {
       "id": "trends-rising-7d",
-      "count": 237
+      "count": 243
     },
     {
       "id": "trends-rising-30d",
-      "count": 169
+      "count": 174
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 140
+      "count": 136
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 112
+      "count": 114
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 87
+      "count": 92
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 80
+      "count": 82
     },
     {
       "id": "hn-showhn",
@@ -81,54 +81,58 @@
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 52
+      "count": 56
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 51
+      "count": 53
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 42
+      "count": 44
     },
     {
       "id": "press-new",
-      "count": 42
+      "count": 43
     },
     {
       "id": "alphabetagamer",
-      "count": 41
+      "count": 42
     },
     {
       "id": "steam-latest-indie",
-      "count": 40
+      "count": 30
     },
     {
       "id": "steam-new",
-      "count": 40
+      "count": 30
     },
     {
       "id": "armorgames-new",
-      "count": 22
+      "count": 21
     },
     {
       "id": "steam-popular-new",
-      "count": 14
+      "count": 17
     },
     {
       "id": "itch-featured-feed",
-      "count": 12
+      "count": 11
     },
     {
       "id": "itch-featured",
-      "count": 12
+      "count": 11
     },
     {
       "id": "itch-new-popular-web",
-      "count": 9
+      "count": 10
     },
     {
       "id": "itch-popular",
+      "count": 10
+    },
+    {
+      "id": "steam-top-wishlist",
       "count": 9
     },
     {
@@ -140,16 +144,12 @@
       "count": 9
     },
     {
-      "id": "steam-top-wishlist",
-      "count": 8
-    },
-    {
       "id": "steam-feed-topsellers",
       "count": 5
     },
     {
       "id": "steam-popular-new-indie",
-      "count": 3
+      "count": 4
     },
     {
       "id": "newgrounds-latest",
@@ -284,6 +284,68 @@
         "newgrounds-new",
         "newgrounds-daily-top",
         "newgrounds-top"
+      ]
+    },
+    {
+      "name": "backrooms",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 10,
+      "sourceIds": [
+        "trends-rising-7d-horror-game",
+        "trends-rising-7d",
+        "trends-rising-30d-horror-game",
+        "trends-rising-30d",
+        "github-html5-games",
+        "github-game",
+        "itch-newest-web",
+        "itch-new",
+        "alphabetagamer",
+        "press-new"
+      ]
+    },
+    {
+      "name": "Tidegate",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "github-html5-games",
+        "github-game",
+        "itch-newest-web",
+        "itch-new"
+      ]
+    },
+    {
+      "name": "every last grain",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 6,
+      "sourceIds": [
+        "trends-rising-7d-itch-io",
+        "trends-rising-7d",
+        "trends-rising-30d-itch-io",
+        "trends-rising-30d",
+        "itch-new-popular-web",
+        "itch-popular"
       ]
     },
     {
@@ -982,57 +1044,6 @@
     },
     {
       "name": "Düz Okey",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "LICKED",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Caramel (Bunny)",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Tidy Diary",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
