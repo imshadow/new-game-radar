@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-18T20:05:30.702Z",
+  "generatedAt": "2026-12-18T23:43:13.694Z",
   "totalCandidates": 3000,
   "pendingSeo": 1553,
   "channelCounts": {
+    "wiki": 524,
     "pending": 347,
-    "online": 688,
-    "wiki": 518
+    "online": 682
   },
   "fastClassCounts": {
+    "wiki:pending": 524,
     "pending:pending": 347,
-    "online:pending": 688,
-    "wiki:pending": 518
+    "online:pending": 682
   },
   "strategicCounts": {
+    "wiki:0": 473,
+    "wiki:1": 51,
     "pending:0": 338,
-    "online:1": 352,
+    "online:1": 327,
     "online:3": 1,
-    "wiki:0": 465,
-    "wiki:1": 53,
-    "online:0": 331,
+    "online:0": 350,
     "online:2": 4,
     "pending:1": 9
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 445
-    },
-    {
-      "id": "itch-new",
-      "count": 341
-    },
-    {
-      "id": "itch-new-feed",
-      "count": 340
-    },
-    {
-      "id": "steam-upcoming-indie",
-      "count": 339
-    },
-    {
-      "id": "itch-newest-web",
-      "count": 339
+      "count": 425
     },
     {
       "id": "github-html5-games",
-      "count": 309
+      "count": 329
     },
     {
       "id": "github-game",
-      "count": 309
+      "count": 329
+    },
+    {
+      "id": "steam-upcoming-indie",
+      "count": 319
+    },
+    {
+      "id": "itch-new",
+      "count": 315
+    },
+    {
+      "id": "itch-newest-web",
+      "count": 313
+    },
+    {
+      "id": "itch-new-feed",
+      "count": 313
     },
     {
       "id": "trends-rising-7d",
-      "count": 242
+      "count": 244
     },
     {
       "id": "trends-rising-30d",
-      "count": 170
+      "count": 174
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 144
+      "count": 141
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -69,42 +69,42 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 90
+      "count": 92
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 80
+      "count": 81
     },
     {
       "id": "hn-showhn",
-      "count": 71
+      "count": 73
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 53
+      "count": 56
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 53
+      "count": 55
     },
     {
-      "id": "steam-latest-indie",
-      "count": 45
-    },
-    {
-      "id": "steam-new",
+      "id": "trends-rising-30d-itch-io",
       "count": 45
     },
     {
       "id": "press-new",
-      "count": 44
-    },
-    {
-      "id": "trends-rising-30d-itch-io",
-      "count": 43
+      "count": 45
     },
     {
       "id": "alphabetagamer",
+      "count": 43
+    },
+    {
+      "id": "steam-latest-indie",
+      "count": 42
+    },
+    {
+      "id": "steam-new",
       "count": 42
     },
     {
@@ -112,8 +112,12 @@
       "count": 22
     },
     {
+      "id": "steam-top-wishlist",
+      "count": 19
+    },
+    {
       "id": "steam-popular-new",
-      "count": 12
+      "count": 13
     },
     {
       "id": "itch-featured-feed",
@@ -132,16 +136,12 @@
       "count": 10
     },
     {
-      "id": "steam-top-wishlist",
+      "id": "itch-new-popular-web",
       "count": 9
     },
     {
-      "id": "itch-new-popular-web",
-      "count": 8
-    },
-    {
       "id": "itch-popular",
-      "count": 8
+      "count": 9
     },
     {
       "id": "steam-popular-new-indie",
@@ -268,6 +268,30 @@
       ]
     },
     {
+      "name": "backrooms",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 10,
+      "sourceIds": [
+        "trends-rising-7d-horror-game",
+        "trends-rising-7d",
+        "trends-rising-30d-horror-game",
+        "trends-rising-30d",
+        "github-html5-games",
+        "github-game",
+        "itch-newest-web",
+        "itch-new",
+        "alphabetagamer",
+        "press-new"
+      ]
+    },
+    {
       "name": "Minato",
       "channel": "online",
       "fastClass": "pending",
@@ -282,6 +306,26 @@
         "steam-upcoming-wishlist",
         "steam-upcoming",
         "steam-upcoming-indie",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "every last grain",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 6,
+      "sourceIds": [
+        "trends-rising-7d-itch-io",
+        "trends-rising-7d",
+        "trends-rising-30d-itch-io",
+        "trends-rising-30d",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -342,25 +386,6 @@
         "steam-popular-new",
         "itch-new-popular-web",
         "itch-popular"
-      ]
-    },
-    {
-      "name": "Sleighline",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 18,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
       ]
     },
     {
@@ -945,111 +970,88 @@
       ]
     },
     {
-      "name": "Worm Harvest",
-      "channel": "wiki",
+      "name": "Darbar — Rule the Court",
+      "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Brawlmancer",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
       "nameRisk": 5,
       "strategicCount": 1,
-      "sourceCount": 4,
+      "sourceCount": 3,
       "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     },
     {
-      "name": "Rage Trip",
-      "channel": "wiki",
+      "name": "Whistler's Gate",
+      "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
       "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 4,
+      "sourceCount": 3,
       "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     },
     {
-      "name": "Soulbanner",
-      "channel": "wiki",
+      "name": "Grand Dad Auto 16",
+      "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
       "nameRisk": 5,
       "strategicCount": 1,
-      "sourceCount": 4,
+      "sourceCount": 3,
       "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     },
     {
-      "name": "When Dawn Fails",
-      "channel": "wiki",
+      "name": "One More Wave",
+      "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
       "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 4,
+      "sourceCount": 3,
       "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     },
     {
-      "name": "Brew Almighty",
-      "channel": "wiki",
+      "name": "심야 이상현상 제보국 : 주파수 02:00",
+      "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 18,
       "strategicCount": 1,
-      "sourceCount": 4,
+      "sourceCount": 3,
       "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     }
   ]
