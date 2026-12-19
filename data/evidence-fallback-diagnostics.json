@@ -1,75 +1,75 @@
 {
-  "generatedAt": "2026-12-19T18:51:12.613Z",
+  "generatedAt": "2026-12-19T22:06:43.452Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1541,
+  "pendingSeo": 1551,
   "channelCounts": {
-    "online": 691,
-    "pending": 352,
-    "wiki": 498
+    "wiki": 502,
+    "pending": 361,
+    "online": 688
   },
   "fastClassCounts": {
-    "online:pending": 691,
-    "pending:pending": 352,
-    "wiki:pending": 498
+    "wiki:pending": 502,
+    "pending:pending": 361,
+    "online:pending": 688
   },
   "strategicCounts": {
-    "online:1": 331,
-    "pending:0": 343,
+    "wiki:0": 468,
+    "pending:0": 352,
+    "online:1": 316,
+    "wiki:1": 34,
     "online:3": 1,
-    "wiki:1": 31,
-    "wiki:0": 467,
-    "online:0": 356,
+    "online:0": 368,
     "online:2": 3,
     "pending:1": 9
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 425
+      "count": 427
     },
     {
       "id": "github-html5-games",
-      "count": 334
+      "count": 347
     },
     {
       "id": "github-game",
-      "count": 334
-    },
-    {
-      "id": "itch-new",
-      "count": 318
+      "count": 347
     },
     {
       "id": "steam-upcoming-indie",
       "count": 317
     },
     {
+      "id": "itch-new",
+      "count": 315
+    },
+    {
       "id": "itch-new-feed",
-      "count": 317
+      "count": 313
     },
     {
       "id": "itch-newest-web",
-      "count": 316
+      "count": 301
     },
     {
       "id": "trends-rising-7d",
-      "count": 248
+      "count": 251
     },
     {
       "id": "trends-rising-30d",
-      "count": 170
+      "count": 174
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 140
+      "count": 142
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 117
+      "count": 116
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 90
+      "count": 95
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -77,47 +77,39 @@
     },
     {
       "id": "hn-showhn",
-      "count": 73
-    },
-    {
-      "id": "trends-rising-7d-itch-io",
-      "count": 54
+      "count": 72
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 52
+      "count": 56
+    },
+    {
+      "id": "trends-rising-7d-itch-io",
+      "count": 55
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 45
+      "count": 47
     },
     {
       "id": "press-new",
-      "count": 44
+      "count": 45
     },
     {
       "id": "alphabetagamer",
-      "count": 43
+      "count": 44
     },
     {
       "id": "steam-latest-indie",
-      "count": 26
+      "count": 28
     },
     {
       "id": "steam-new",
-      "count": 26
+      "count": 28
     },
     {
       "id": "armorgames-new",
       "count": 22
-    },
-    {
-      "id": "newgrounds-daily-top",
-      "count": 12
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 12
     },
     {
       "id": "itch-featured-feed",
@@ -128,20 +120,28 @@
       "count": 11
     },
     {
+      "id": "newgrounds-daily-top",
+      "count": 11
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 11
+    },
+    {
       "id": "steam-top-wishlist",
-      "count": 9
+      "count": 10
     },
     {
       "id": "steam-popular-new",
-      "count": 8
+      "count": 9
     },
     {
       "id": "itch-new-popular-web",
-      "count": 6
+      "count": 7
     },
     {
       "id": "itch-popular",
-      "count": 6
+      "count": 7
     },
     {
       "id": "steam-feed-topsellers",
@@ -231,21 +231,27 @@
       ]
     },
     {
-      "name": "Blue Tongue 👅",
+      "name": "backrooms",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 1,
+      "discoveryScore": 20,
+      "platforms": 2,
       "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 4,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 10,
       "sourceIds": [
-        "newgrounds-latest",
-        "newgrounds-new",
-        "newgrounds-daily-top",
-        "newgrounds-top"
+        "trends-rising-7d-horror-game",
+        "trends-rising-7d",
+        "trends-rising-30d-horror-game",
+        "trends-rising-30d",
+        "github-html5-games",
+        "github-game",
+        "itch-newest-web",
+        "itch-new",
+        "alphabetagamer",
+        "press-new"
       ]
     },
     {
@@ -263,6 +269,26 @@
         "steam-upcoming-wishlist",
         "steam-upcoming",
         "steam-upcoming-indie",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "every last grain",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 6,
+      "sourceIds": [
+        "trends-rising-7d-itch-io",
+        "trends-rising-7d",
+        "trends-rising-30d-itch-io",
+        "trends-rising-30d",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -386,6 +412,23 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Gravity Flip: Snack Runner",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -998,40 +1041,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Vila Turbo",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "VOLTSWARM",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
