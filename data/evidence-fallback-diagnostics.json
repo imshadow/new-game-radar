@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-19T08:36:32.167Z",
+  "generatedAt": "2026-12-19T14:42:50.957Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1554,
+  "pendingSeo": 1547,
   "channelCounts": {
-    "wiki": 517,
-    "pending": 348,
-    "online": 689
+    "wiki": 503,
+    "pending": 367,
+    "online": 677
   },
   "fastClassCounts": {
-    "wiki:pending": 517,
-    "pending:pending": 348,
-    "online:pending": 689
+    "wiki:pending": 503,
+    "pending:pending": 367,
+    "online:pending": 677
   },
   "strategicCounts": {
-    "wiki:0": 468,
-    "pending:0": 339,
-    "online:1": 338,
-    "wiki:1": 49,
+    "wiki:0": 469,
+    "pending:0": 358,
+    "wiki:1": 34,
+    "online:1": 326,
     "online:3": 1,
     "online:0": 347,
     "online:2": 3,
@@ -25,35 +25,35 @@
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 426
-    },
-    {
-      "id": "github-html5-games",
-      "count": 328
-    },
-    {
-      "id": "github-game",
-      "count": 328
+      "count": 427
     },
     {
       "id": "itch-new",
-      "count": 322
+      "count": 328
     },
     {
-      "id": "itch-newest-web",
-      "count": 320
+      "id": "github-html5-games",
+      "count": 326
+    },
+    {
+      "id": "github-game",
+      "count": 326
     },
     {
       "id": "itch-new-feed",
-      "count": 320
+      "count": 326
     },
     {
       "id": "steam-upcoming-indie",
       "count": 317
     },
     {
+      "id": "itch-newest-web",
+      "count": 309
+    },
+    {
       "id": "trends-rising-7d",
-      "count": 249
+      "count": 253
     },
     {
       "id": "trends-rising-30d",
@@ -61,19 +61,19 @@
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 141
+      "count": 142
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 117
+      "count": 118
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 92
+      "count": 94
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 81
+      "count": 80
     },
     {
       "id": "hn-showhn",
@@ -85,15 +85,15 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 55
+      "count": 56
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 46
+      "count": 47
     },
     {
       "id": "press-new",
-      "count": 46
+      "count": 45
     },
     {
       "id": "alphabetagamer",
@@ -101,15 +101,15 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 41
+      "count": 26
     },
     {
       "id": "steam-new",
-      "count": 41
+      "count": 26
     },
     {
       "id": "armorgames-new",
-      "count": 21
+      "count": 22
     },
     {
       "id": "newgrounds-daily-top",
@@ -160,19 +160,15 @@
       "count": 2
     },
     {
-      "id": "indiegamesplus",
-      "count": 2
-    },
-    {
-      "id": "y8-new",
-      "count": 1
-    },
-    {
       "id": "lagged-new",
       "count": 1
     },
     {
       "id": "poki-new",
+      "count": 1
+    },
+    {
+      "id": "indiegamesplus",
       "count": 1
     }
   ],
@@ -277,23 +273,6 @@
       ]
     },
     {
-      "name": "Arrow Escape",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 16,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "y8-new",
-        "github-html5-games",
-        "github-game"
-      ]
-    },
-    {
       "name": "Minato",
       "channel": "online",
       "fastClass": "pending",
@@ -390,6 +369,23 @@
       ]
     },
     {
+      "name": "SHAPE UP",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
       "name": "HEGEMONY",
       "channel": "online",
       "fastClass": "pending",
@@ -443,14 +439,167 @@
       ]
     },
     {
-      "name": "LAST LIGHT",
+      "name": "Ember Valley",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 11,
+      "discoveryScore": 10,
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Gangster Fahter",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Pakora Pakro",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Pixel rally",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Iron Rain",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Lion Chase Rail Runner",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Siege Wars",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Bellwater",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Frogleaf Ferry",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Alchemy Pour 5000",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -749,23 +898,6 @@
       ]
     },
     {
-      "name": "SHAPE UP",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
       "name": "Odd One Out: Daily Visual Puzzles",
       "channel": "online",
       "fastClass": "pending",
@@ -916,150 +1048,6 @@
         "itch-newest-web",
         "itch-new",
         "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Nightfall Hunter",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Orbit Merge",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Find the Powder",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Know Your Cars",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Beep Bot: Code Puzzles",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Scawy Game",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 5,
-      "sourceIds": [
-        "steam-popular-new",
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "trends-rising-30d-horror-game",
-        "trends-rising-30d"
-      ]
-    },
-    {
-      "name": "suzy says",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 8,
-      "sourceIds": [
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "trends-rising-7d-itch-io",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d",
-        "trends-rising-30d-horror-game",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "CRACK TOSS!™",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
-        "steam-latest-indie",
-        "steam-new"
       ]
     }
   ]
