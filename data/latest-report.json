@@ -1,51 +1,50 @@
 {
-  "scannedAt": "2026-12-19T02:39:36.009Z",
+  "scannedAt": "2026-12-19T08:35:09.557Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 334,
+  "totalAdded": 429,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 36
+      "added": 34
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 4
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 36
+      "added": 35
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "itch-featured-feed",
       "sourceName": "itch.io Featured Feed",
-      "total": 10,
-      "added": 0
+      "error": "远程站点返回 429"
     },
     {
       "ok": true,
       "sourceId": "steam-top-wishlist",
       "sourceName": "Steam Top Wishlists",
       "total": 50,
-      "added": 0
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 25
+      "added": 50
     },
     {
       "ok": true,
@@ -59,35 +58,35 @@
       "sourceId": "newgrounds-daily-top",
       "sourceName": "Newgrounds Daily Top Five",
       "total": 5,
-      "added": 0
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 2
+      "added": 10
     },
     {
       "ok": true,
       "sourceId": "crazygames-new",
       "sourceName": "CrazyGames 新游戏",
       "total": 70,
-      "added": 0
+      "added": 19
     },
     {
       "ok": true,
       "sourceId": "poki-new",
       "sourceName": "Poki 新游戏",
       "total": 140,
-      "added": 1
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 32
+      "added": 37
     },
     {
       "ok": false,
@@ -107,14 +106,14 @@
       "sourceId": "armorgames-new",
       "sourceName": "Armor Games 首页推荐",
       "total": 49,
-      "added": 18
+      "added": 14
     },
     {
       "ok": true,
       "sourceId": "steam-upcoming-wishlist",
       "sourceName": "Steam 热门即将推出",
       "total": 50,
-      "added": 43
+      "added": 28
     },
     {
       "ok": true,
@@ -131,10 +130,11 @@
       "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "alphabetagamer",
       "sourceName": "Alpha Beta Gamer",
-      "error": "fetch failed"
+      "total": 30,
+      "added": 3
     },
     {
       "ok": true,
@@ -147,22 +147,22 @@
       "ok": true,
       "sourceId": "github-html5-games",
       "sourceName": "GitHub 新建 HTML5 游戏仓库",
-      "total": 45,
-      "added": 15
+      "total": 46,
+      "added": 30
     },
     {
       "ok": true,
       "sourceId": "steam-upcoming-indie",
       "sourceName": "Steam 即将推出的独立游戏",
       "total": 50,
-      "added": 49
+      "added": 44
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new-indie",
       "sourceName": "Steam 独立游戏热门新发行",
-      "total": 38,
-      "added": 24
+      "total": 41,
+      "added": 41
     },
     {
       "ok": true,
@@ -177,37 +177,79 @@
       "sourceName": "GOG 新上架游戏",
       "total": 29,
       "added": 0
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-7d-itch-io",
+      "sourceName": "Trends上涨 7天 · itch io",
+      "total": 7,
+      "added": 0
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-30d-itch-io",
+      "sourceName": "Trends上涨 30天 · itch io",
+      "total": 14,
+      "added": 3
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-7d-indie-game",
+      "sourceName": "Trends上涨 7天 · indie game",
+      "total": 8,
+      "added": 7
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-30d-indie-game",
+      "sourceName": "Trends上涨 30天 · indie game",
+      "total": 18,
+      "added": 10
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-7d-horror-game",
+      "sourceName": "Trends上涨 7天 · horror game",
+      "total": 4,
+      "added": 1
+    },
+    {
+      "ok": true,
+      "sourceId": "trends-rising-30d-horror-game",
+      "sourceName": "Trends上涨 30天 · horror game",
+      "total": 7,
+      "added": 1
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
-  "seoBlocked": 0,
+  "seoBlocked": 5,
   "seoFreePath": {
-    "queueSize": 0,
-    "attempted": 0,
+    "queueSize": 20,
+    "attempted": 5,
     "verified": 0,
     "failed": 0,
-    "blocked": 0,
-    "abortedAfter": 0,
-    "skipped": true,
-    "blockedUntil": "2026-12-19T05:41:23.460Z"
+    "blocked": 5,
+    "abortedAfter": 5,
+    "skipped": false,
+    "blockedUntil": "2026-12-19T14:35:46.349Z"
   },
   "fastModelVersion": 3,
-  "fastPassedCount": 218,
-  "fastWatchCount": 457,
-  "fastRejectedCount": 781,
+  "fastPassedCount": 212,
+  "fastWatchCount": 454,
+  "fastRejectedCount": 780,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
   "youtubeErrors": 0,
-  "trendsVerified": 5,
+  "trendsVerified": 4,
   "trendErrors": 0,
   "trendBatchRan": true,
-  "trendQueueSize": 5,
-  "risingDiscoveryRan": false,
+  "trendQueueSize": 4,
+  "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 1237,
+  "seoPassedCount": 1227,
   "trendEligibleCount": 170,
   "trendPendingCount": 0,
   "trendValidatedCount": 169,
@@ -217,9 +259,9 @@
     "independent": 0,
     "test-now": 0,
     "page": 4,
-    "watch": 848,
+    "watch": 849,
     "reject": 31,
-    "pending": 2116,
+    "pending": 2115,
     "error": 1
   },
   "trendProvider": "google-trends-api",
@@ -239,7 +281,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-19T02:39:34.144Z",
+    "checkedAt": "2026-12-19T08:35:07.753Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -259,7 +301,7 @@
   "seoProviderCounts": {
     "duckduckgo+autocomplete": 36,
     "serper+autocomplete": 699,
-    "evidence-fallback": 725
+    "evidence-fallback": 733
   },
   "seoClassificationCounts": {
     "independent": 70,
@@ -312,16 +354,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1369,
-    "wiki": 1273,
-    "pending": 358
+    "online": 1372,
+    "wiki": 1267,
+    "pending": 361
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
     "prepare": 10,
     "watch": 22,
-    "weak": 1241
+    "weak": 1235
   },
   "serperVerification": {
     "rushMode": true,
@@ -370,7 +412,7 @@
         "quotaStopped": true
       }
     },
-    "ranAt": "2026-12-19T02:41:00.414Z"
+    "ranAt": "2026-12-19T08:36:31.908Z"
   },
   "seoErrorCandidates": 1,
   "serperConfiguredSlots": 3,
@@ -411,34 +453,52 @@
         "lastError": null
       }
     },
-    "updatedAt": "2026-12-19T02:41:00.413Z"
+    "updatedAt": "2026-12-19T08:36:31.907Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1544,
-    "eligibleCount": 4,
-    "queueSize": 4,
-    "verified": 4,
+    "pendingCount": 1554,
+    "eligibleCount": 22,
+    "queueSize": 22,
+    "verified": 22,
     "channelVerified": {
-      "online": 1,
-      "wiki": 3,
+      "online": 3,
+      "wiki": 19,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 1,
-      "watch": 2,
-      "weak": 1,
+      "pass": 6,
+      "watch": 7,
+      "weak": 9,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "Hidden Objects : The Holiday Heist",
-      "The Backrooms : Threshold",
-      "Whispers from Below",
-      "GTFOH"
+      "bioshock",
+      "backrooms",
+      "Arrow Escape",
+      "every last grain",
+      "Scawy Game",
+      "suzy says",
+      "CRACK TOSS!™",
+      "FateTrigger",
+      "Godzilla: Destroy All Monsters Melee Remastered",
+      "Don't Get Fired!",
+      "Click Army",
+      "STICKBIT",
+      "Beatspan",
+      "Steve",
+      "Boot Loot",
+      "Wild Isle: Seasons of Adventure",
+      "Prospector Collector",
+      "Questwing",
+      "Bitrask",
+      "My Little Kitty",
+      "Lost Wallet",
+      "Con-Man"
     ],
-    "ranAt": "2026-12-19T02:41:01.171Z"
+    "ranAt": "2026-12-19T08:36:32.704Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -460,10 +520,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-19T02:41:02.501Z"
+    "ranAt": "2026-12-19T08:36:34.026Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-19T02:41:02.565Z",
+    "checkedAt": "2026-12-19T08:36:34.088Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -520,14 +580,14 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-19T02:41:02.680Z"
+    "updatedAt": "2026-12-19T08:36:34.196Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
   },
   "channelOpportunityCounts": {
     "online": {
-      "validated": 288,
+      "validated": 289,
       "rising": 18,
       "recommended": 0
     },
@@ -574,15 +634,15 @@
     },
     "pendingByChannel": {
       "online": 278,
-      "wiki": 672
+      "wiki": 680
     },
     "pendingByTier": {
-      "strong": 18,
-      "secondary": 357,
-      "strategic": 575
+      "strong": 19,
+      "secondary": 356,
+      "strategic": 583
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-19T02:41:03.403Z"
+    "ranAt": "2026-12-19T08:36:34.930Z"
   }
 }
