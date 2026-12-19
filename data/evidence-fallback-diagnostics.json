@@ -1,103 +1,103 @@
 {
-  "generatedAt": "2026-12-19T14:42:50.957Z",
+  "generatedAt": "2026-12-19T18:51:12.613Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1547,
+  "pendingSeo": 1541,
   "channelCounts": {
-    "wiki": 503,
-    "pending": 367,
-    "online": 677
+    "online": 691,
+    "pending": 352,
+    "wiki": 498
   },
   "fastClassCounts": {
-    "wiki:pending": 503,
-    "pending:pending": 367,
-    "online:pending": 677
+    "online:pending": 691,
+    "pending:pending": 352,
+    "wiki:pending": 498
   },
   "strategicCounts": {
-    "wiki:0": 469,
-    "pending:0": 358,
-    "wiki:1": 34,
-    "online:1": 326,
+    "online:1": 331,
+    "pending:0": 343,
     "online:3": 1,
-    "online:0": 347,
+    "wiki:1": 31,
+    "wiki:0": 467,
+    "online:0": 356,
     "online:2": 3,
     "pending:1": 9
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 427
-    },
-    {
-      "id": "itch-new",
-      "count": 328
+      "count": 425
     },
     {
       "id": "github-html5-games",
-      "count": 326
+      "count": 334
     },
     {
       "id": "github-game",
-      "count": 326
+      "count": 334
     },
     {
-      "id": "itch-new-feed",
-      "count": 326
+      "id": "itch-new",
+      "count": 318
     },
     {
       "id": "steam-upcoming-indie",
       "count": 317
     },
     {
+      "id": "itch-new-feed",
+      "count": 317
+    },
+    {
       "id": "itch-newest-web",
-      "count": 309
+      "count": 316
     },
     {
       "id": "trends-rising-7d",
-      "count": 253
+      "count": 248
     },
     {
       "id": "trends-rising-30d",
-      "count": 175
+      "count": 170
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 142
+      "count": 140
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 118
+      "count": 117
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 94
+      "count": 90
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 80
+      "count": 79
     },
     {
       "id": "hn-showhn",
-      "count": 71
-    },
-    {
-      "id": "trends-rising-30d-horror-game",
-      "count": 56
+      "count": 73
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 56
+      "count": 54
+    },
+    {
+      "id": "trends-rising-30d-horror-game",
+      "count": 52
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 47
-    },
-    {
-      "id": "press-new",
       "count": 45
     },
     {
-      "id": "alphabetagamer",
+      "id": "press-new",
       "count": 44
+    },
+    {
+      "id": "alphabetagamer",
+      "count": 43
     },
     {
       "id": "steam-latest-indie",
@@ -113,15 +113,11 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 13
+      "count": 12
     },
     {
       "id": "newgrounds-top",
-      "count": 13
-    },
-    {
-      "id": "steam-popular-new",
-      "count": 11
+      "count": 12
     },
     {
       "id": "itch-featured-feed",
@@ -133,23 +129,23 @@
     },
     {
       "id": "steam-top-wishlist",
-      "count": 10
+      "count": 9
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 8
     },
     {
       "id": "itch-new-popular-web",
-      "count": 7
+      "count": 6
     },
     {
       "id": "itch-popular",
-      "count": 7
+      "count": 6
     },
     {
       "id": "steam-feed-topsellers",
       "count": 4
-    },
-    {
-      "id": "steam-popular-new-indie",
-      "count": 3
     },
     {
       "id": "newgrounds-latest",
@@ -157,6 +153,10 @@
     },
     {
       "id": "newgrounds-new",
+      "count": 2
+    },
+    {
+      "id": "steam-popular-new-indie",
       "count": 2
     },
     {
@@ -249,30 +249,6 @@
       ]
     },
     {
-      "name": "backrooms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 10,
-      "sourceIds": [
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "trends-rising-30d-horror-game",
-        "trends-rising-30d",
-        "github-html5-games",
-        "github-game",
-        "itch-newest-web",
-        "itch-new",
-        "alphabetagamer",
-        "press-new"
-      ]
-    },
-    {
       "name": "Minato",
       "channel": "online",
       "fastClass": "pending",
@@ -287,26 +263,6 @@
         "steam-upcoming-wishlist",
         "steam-upcoming",
         "steam-upcoming-indie",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "every last grain",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 6,
-      "sourceIds": [
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -430,6 +386,108 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Trap Circuit",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "CHICKEN JOCKEY",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Beyond the Golden Pines",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Realm Of The Abyss",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "ORBIT",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Unknown Meaning",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -967,74 +1025,6 @@
     },
     {
       "name": "VOLTSWARM",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Petal Chime",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Rastro",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Glaze Line",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Lanewave",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
