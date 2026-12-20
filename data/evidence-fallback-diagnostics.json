@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-20T17:22:50.449Z",
+  "generatedAt": "2026-12-20T20:47:18.081Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1559,
+  "pendingSeo": 1566,
   "channelCounts": {
-    "pending": 352,
-    "online": 711,
-    "wiki": 496
+    "wiki": 498,
+    "online": 716,
+    "pending": 352
   },
   "fastClassCounts": {
-    "pending:pending": 352,
-    "online:pending": 711,
-    "wiki:pending": 496
+    "wiki:pending": 498,
+    "online:pending": 716,
+    "pending:pending": 352
   },
   "strategicCounts": {
+    "wiki:0": 471,
+    "online:1": 320,
     "pending:0": 344,
-    "online:1": 324,
-    "online:3": 1,
-    "wiki:0": 469,
     "wiki:1": 27,
-    "online:0": 383,
+    "online:3": 1,
+    "online:0": 392,
     "online:2": 3,
     "pending:1": 8
   },
@@ -29,47 +29,47 @@
     },
     {
       "id": "github-html5-games",
-      "count": 360
+      "count": 370
     },
     {
       "id": "github-game",
-      "count": 360
+      "count": 370
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 317
+      "count": 316
     },
     {
       "id": "itch-new",
-      "count": 311
+      "count": 307
     },
     {
       "id": "itch-new-feed",
-      "count": 310
+      "count": 305
     },
     {
       "id": "itch-newest-web",
-      "count": 308
+      "count": 304
     },
     {
       "id": "trends-rising-7d",
-      "count": 252
+      "count": 256
     },
     {
       "id": "trends-rising-30d",
-      "count": 167
+      "count": 173
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 142
+      "count": 144
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 115
+      "count": 116
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 98
+      "count": 101
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -77,27 +77,27 @@
     },
     {
       "id": "hn-showhn",
-      "count": 73
-    },
-    {
-      "id": "trends-rising-7d-itch-io",
-      "count": 54
+      "count": 74
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 52
+      "count": 56
     },
     {
-      "id": "press-new",
-      "count": 47
-    },
-    {
-      "id": "alphabetagamer",
-      "count": 46
+      "id": "trends-rising-7d-itch-io",
+      "count": 55
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 44
+      "count": 48
+    },
+    {
+      "id": "press-new",
+      "count": 48
+    },
+    {
+      "id": "alphabetagamer",
+      "count": 47
     },
     {
       "id": "armorgames-new",
@@ -105,19 +105,27 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 21
+      "count": 20
     },
     {
       "id": "steam-new",
-      "count": 21
+      "count": 20
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 13
+      "count": 11
     },
     {
       "id": "newgrounds-top",
-      "count": 13
+      "count": 11
+    },
+    {
+      "id": "steam-top-wishlist",
+      "count": 10
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 10
     },
     {
       "id": "itch-featured-feed",
@@ -128,20 +136,12 @@
       "count": 10
     },
     {
-      "id": "steam-popular-new",
-      "count": 9
-    },
-    {
-      "id": "steam-top-wishlist",
-      "count": 9
-    },
-    {
       "id": "itch-new-popular-web",
-      "count": 6
+      "count": 8
     },
     {
       "id": "itch-popular",
-      "count": 6
+      "count": 8
     },
     {
       "id": "steam-feed-topsellers",
@@ -226,6 +226,50 @@
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "backrooms",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 10,
+      "sourceIds": [
+        "trends-rising-7d-horror-game",
+        "trends-rising-7d",
+        "trends-rising-30d-horror-game",
+        "trends-rising-30d",
+        "github-html5-games",
+        "github-game",
+        "itch-newest-web",
+        "itch-new",
+        "alphabetagamer",
+        "press-new"
+      ]
+    },
+    {
+      "name": "every last grain",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 6,
+      "sourceIds": [
+        "trends-rising-7d-itch-io",
+        "trends-rising-7d",
+        "trends-rising-30d-itch-io",
+        "trends-rising-30d",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -990,40 +1034,6 @@
     },
     {
       "name": "Unknown Meaning",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Gangster Fahter",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Pakora Pakro",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
