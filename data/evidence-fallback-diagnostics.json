@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-20T06:18:21.483Z",
+  "generatedAt": "2026-12-20T12:19:46.922Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1557,
+  "pendingSeo": 1565,
   "channelCounts": {
-    "wiki": 504,
-    "pending": 354,
-    "online": 699
+    "wiki": 502,
+    "pending": 352,
+    "online": 711
   },
   "fastClassCounts": {
-    "wiki:pending": 504,
-    "pending:pending": 354,
-    "online:pending": 699
+    "wiki:pending": 502,
+    "pending:pending": 352,
+    "online:pending": 711
   },
   "strategicCounts": {
     "wiki:0": 472,
-    "pending:0": 345,
-    "online:1": 316,
-    "wiki:1": 32,
+    "wiki:1": 30,
+    "pending:0": 344,
+    "online:1": 315,
     "online:3": 1,
-    "online:0": 379,
-    "online:2": 3,
-    "pending:1": 9
+    "online:0": 391,
+    "online:2": 4,
+    "pending:1": 8
   },
   "topSources": [
     {
@@ -29,11 +29,11 @@
     },
     {
       "id": "github-html5-games",
-      "count": 358
+      "count": 370
     },
     {
       "id": "github-game",
-      "count": 358
+      "count": 370
     },
     {
       "id": "steam-upcoming-indie",
@@ -41,23 +41,23 @@
     },
     {
       "id": "itch-new",
-      "count": 300
+      "count": 299
     },
     {
       "id": "itch-new-feed",
-      "count": 298
-    },
-    {
-      "id": "itch-newest-web",
       "count": 297
     },
     {
+      "id": "itch-newest-web",
+      "count": 296
+    },
+    {
       "id": "trends-rising-7d",
-      "count": 258
+      "count": 257
     },
     {
       "id": "trends-rising-30d",
-      "count": 173
+      "count": 172
     },
     {
       "id": "steam-upcoming-wishlist",
@@ -69,7 +69,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 101
+      "count": 102
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -80,11 +80,11 @@
       "count": 73
     },
     {
-      "id": "trends-rising-7d-itch-io",
-      "count": 57
+      "id": "trends-rising-30d-horror-game",
+      "count": 56
     },
     {
-      "id": "trends-rising-30d-horror-game",
+      "id": "trends-rising-7d-itch-io",
       "count": 56
     },
     {
@@ -92,20 +92,20 @@
       "count": 48
     },
     {
-      "id": "trends-rising-30d-itch-io",
-      "count": 47
-    },
-    {
       "id": "alphabetagamer",
       "count": 47
     },
     {
+      "id": "trends-rising-30d-itch-io",
+      "count": 46
+    },
+    {
       "id": "steam-latest-indie",
-      "count": 26
+      "count": 24
     },
     {
       "id": "steam-new",
-      "count": 26
+      "count": 24
     },
     {
       "id": "armorgames-new",
@@ -120,15 +120,15 @@
       "count": 15
     },
     {
+      "id": "steam-top-wishlist",
+      "count": 10
+    },
+    {
       "id": "itch-featured-feed",
-      "count": 11
+      "count": 10
     },
     {
       "id": "itch-featured",
-      "count": 11
-    },
-    {
-      "id": "steam-top-wishlist",
       "count": 10
     },
     {
@@ -158,6 +158,14 @@
     {
       "id": "steam-popular-new-indie",
       "count": 2
+    },
+    {
+      "id": "crazygames-new",
+      "count": 1
+    },
+    {
+      "id": "y8-new",
+      "count": 1
     },
     {
       "id": "lagged-new",
@@ -191,6 +199,22 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Escape the Temple of Kukulkan",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 7,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "crazygames-new",
+        "y8-new"
       ]
     },
     {
@@ -412,6 +436,125 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Crown Blast: Vault Puzzle",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Shape Up! — Slime Gym",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Sprout Market 3D Remake",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "NOT SO FAST! - HELL'S BELLS",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Cookie Sneak!",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Bobo Race 3D",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 12,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Soul of the Ruin",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -727,23 +870,6 @@
       ]
     },
     {
-      "name": "Beyond the Golden Pines",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
       "name": "Realm Of The Abyss",
       "channel": "online",
       "fastClass": "pending",
@@ -922,125 +1048,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Frogleaf Ferry",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Alchemy Pour 5000",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "UNINVITED: Sabotage Simulator",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "WildCardsWeb",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Solitaire — Klondike",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Defend the Garage",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Stashling's Christmas Magic",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
