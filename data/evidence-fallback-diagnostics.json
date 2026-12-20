@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-20T20:47:18.081Z",
+  "generatedAt": "2026-12-20T23:52:00.534Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1566,
+  "pendingSeo": 1561,
   "channelCounts": {
-    "wiki": 498,
-    "online": 716,
-    "pending": 352
+    "pending": 356,
+    "online": 714,
+    "wiki": 491
   },
   "fastClassCounts": {
-    "wiki:pending": 498,
-    "online:pending": 716,
-    "pending:pending": 352
+    "pending:pending": 356,
+    "online:pending": 714,
+    "wiki:pending": 491
   },
   "strategicCounts": {
-    "wiki:0": 471,
-    "online:1": 320,
-    "pending:0": 344,
-    "wiki:1": 27,
+    "pending:0": 348,
+    "online:1": 329,
     "online:3": 1,
-    "online:0": 392,
+    "wiki:1": 24,
+    "wiki:0": 467,
+    "online:0": 381,
     "online:2": 3,
     "pending:1": 8
   },
@@ -29,35 +29,35 @@
     },
     {
       "id": "github-html5-games",
-      "count": 370
+      "count": 359
     },
     {
       "id": "github-game",
-      "count": 370
+      "count": 359
+    },
+    {
+      "id": "itch-new",
+      "count": 319
+    },
+    {
+      "id": "itch-new-feed",
+      "count": 318
     },
     {
       "id": "steam-upcoming-indie",
       "count": 316
     },
     {
-      "id": "itch-new",
-      "count": 307
-    },
-    {
-      "id": "itch-new-feed",
-      "count": 305
-    },
-    {
       "id": "itch-newest-web",
-      "count": 304
+      "count": 316
     },
     {
       "id": "trends-rising-7d",
-      "count": 256
+      "count": 254
     },
     {
       "id": "trends-rising-30d",
-      "count": 173
+      "count": 169
     },
     {
       "id": "steam-upcoming-wishlist",
@@ -69,7 +69,7 @@
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 101
+      "count": 98
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -80,28 +80,28 @@
       "count": 74
     },
     {
-      "id": "trends-rising-30d-horror-game",
-      "count": 56
+      "id": "trends-rising-7d-itch-io",
+      "count": 54
     },
     {
-      "id": "trends-rising-7d-itch-io",
-      "count": 55
+      "id": "trends-rising-30d-horror-game",
+      "count": 52
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 48
+      "count": 46
     },
     {
       "id": "press-new",
-      "count": 48
+      "count": 44
     },
     {
       "id": "alphabetagamer",
-      "count": 47
+      "count": 43
     },
     {
       "id": "armorgames-new",
-      "count": 23
+      "count": 22
     },
     {
       "id": "steam-latest-indie",
@@ -112,22 +112,6 @@
       "count": 20
     },
     {
-      "id": "newgrounds-daily-top",
-      "count": 11
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 11
-    },
-    {
-      "id": "steam-top-wishlist",
-      "count": 10
-    },
-    {
-      "id": "steam-popular-new",
-      "count": 10
-    },
-    {
       "id": "itch-featured-feed",
       "count": 10
     },
@@ -136,16 +120,32 @@
       "count": 10
     },
     {
+      "id": "newgrounds-daily-top",
+      "count": 10
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 10
+    },
+    {
+      "id": "steam-top-wishlist",
+      "count": 9
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 7
+    },
+    {
       "id": "itch-new-popular-web",
-      "count": 8
+      "count": 6
     },
     {
       "id": "itch-popular",
-      "count": 8
+      "count": 6
     },
     {
       "id": "steam-feed-topsellers",
-      "count": 4
+      "count": 3
     },
     {
       "id": "newgrounds-latest",
@@ -157,7 +157,7 @@
     },
     {
       "id": "steam-popular-new-indie",
-      "count": 2
+      "count": 1
     },
     {
       "id": "lagged-new",
@@ -226,50 +226,6 @@
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "backrooms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 10,
-      "sourceIds": [
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "trends-rising-30d-horror-game",
-        "trends-rising-30d",
-        "github-html5-games",
-        "github-game",
-        "itch-newest-web",
-        "itch-new",
-        "alphabetagamer",
-        "press-new"
-      ]
-    },
-    {
-      "name": "every last grain",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 6,
-      "sourceIds": [
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -412,6 +368,210 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Cross the Castle",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Traffic Weaver",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Aghnolya",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Foldfin · 翼尖来信",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "BLKrose: Rose Match Rush",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Rest in Pieces",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Mochi Swing",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Starcore Merge Lab",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Balanço no Gancho",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Neon Sky Dash",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Pesca y Caza Pro",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "CIRXEL",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -864,176 +1024,6 @@
     },
     {
       "name": "Panic Shift",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Brasswing Grove",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Cell Master",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Reedflip",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Pixel Striker",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Gravity Flip: Snack Runner",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Trap Circuit",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "CHICKEN JOCKEY",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Realm Of The Abyss",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "ORBIT",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Unknown Meaning",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
