@@ -1,43 +1,47 @@
 {
-  "generatedAt": "2026-12-21T13:34:53.195Z",
+  "generatedAt": "2026-12-21T21:52:18.106Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1590,
+  "pendingSeo": 1573,
   "channelCounts": {
-    "wiki": 493,
-    "pending": 353,
-    "online": 744
+    "wiki": 495,
+    "pending": 360,
+    "online": 718
   },
   "fastClassCounts": {
-    "wiki:pending": 493,
-    "pending:pending": 353,
-    "online:pending": 744
+    "wiki:pending": 495,
+    "pending:pending": 360,
+    "online:pending": 718
   },
   "strategicCounts": {
-    "wiki:0": 451,
-    "pending:0": 345,
-    "online:1": 355,
-    "wiki:1": 42,
+    "wiki:0": 460,
+    "pending:0": 352,
+    "online:1": 330,
+    "wiki:1": 35,
+    "online:0": 384,
     "online:3": 1,
-    "online:0": 385,
     "online:2": 3,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 425
+      "count": 436
     },
     {
       "id": "github-html5-games",
-      "count": 363
+      "count": 362
     },
     {
       "id": "github-game",
-      "count": 363
+      "count": 362
+    },
+    {
+      "id": "steam-upcoming-indie",
+      "count": 325
     },
     {
       "id": "itch-new",
-      "count": 323
+      "count": 322
     },
     {
       "id": "itch-new-feed",
@@ -45,91 +49,71 @@
     },
     {
       "id": "itch-newest-web",
-      "count": 320
-    },
-    {
-      "id": "steam-upcoming-indie",
-      "count": 318
+      "count": 319
     },
     {
       "id": "trends-rising-7d",
-      "count": 258
+      "count": 262
     },
     {
       "id": "trends-rising-30d",
-      "count": 174
+      "count": 175
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 148
+      "count": 153
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 118
+      "count": 121
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 104
+      "count": 105
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 78
+      "count": 80
     },
     {
       "id": "hn-showhn",
-      "count": 70
+      "count": 72
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 56
+      "count": 57
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 53
+      "count": 54
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 48
-    },
-    {
-      "id": "alphabetagamer",
-      "count": 44
+      "count": 47
     },
     {
       "id": "press-new",
-      "count": 44
+      "count": 38
+    },
+    {
+      "id": "alphabetagamer",
+      "count": 37
     },
     {
       "id": "steam-latest-indie",
-      "count": 36
+      "count": 29
     },
     {
       "id": "steam-new",
-      "count": 36
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 25
-    },
-    {
-      "id": "itch-popular",
-      "count": 25
+      "count": 29
     },
     {
       "id": "armorgames-new",
-      "count": 23
-    },
-    {
-      "id": "newgrounds-daily-top",
-      "count": 14
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 14
+      "count": 22
     },
     {
       "id": "steam-top-wishlist",
-      "count": 10
+      "count": 11
     },
     {
       "id": "itch-featured-feed",
@@ -140,8 +124,24 @@
       "count": 10
     },
     {
+      "id": "newgrounds-daily-top",
+      "count": 9
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 9
+    },
+    {
       "id": "steam-popular-new",
       "count": 7
+    },
+    {
+      "id": "itch-new-popular-web",
+      "count": 6
+    },
+    {
+      "id": "itch-popular",
+      "count": 6
     },
     {
       "id": "steam-feed-topsellers",
@@ -161,6 +161,10 @@
     },
     {
       "id": "poki-new",
+      "count": 1
+    },
+    {
+      "id": "indiegamesplus",
       "count": 1
     }
   ],
@@ -223,30 +227,6 @@
       ]
     },
     {
-      "name": "backrooms",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 10,
-      "sourceIds": [
-        "trends-rising-7d-horror-game",
-        "trends-rising-7d",
-        "trends-rising-30d-horror-game",
-        "trends-rising-30d",
-        "github-html5-games",
-        "github-game",
-        "itch-newest-web",
-        "itch-new",
-        "alphabetagamer",
-        "press-new"
-      ]
-    },
-    {
       "name": "Minato",
       "channel": "online",
       "fastClass": "pending",
@@ -261,26 +241,6 @@
         "steam-upcoming-wishlist",
         "steam-upcoming",
         "steam-upcoming-indie",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "every last grain",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 6,
-      "sourceIds": [
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -985,6 +945,57 @@
       ]
     },
     {
+      "name": "NIX: The Stolen Moon",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Nuomi's Room — 3D White Cat",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 3,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Santa's Stand",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
       "name": "Scawy Game",
       "channel": "wiki",
       "fastClass": "pending",
@@ -1021,24 +1032,6 @@
         "trends-rising-30d-itch-io",
         "trends-rising-30d",
         "trends-rising-30d-horror-game",
-        "steam-latest-indie",
-        "steam-new"
-      ]
-    },
-    {
-      "name": "Project 14",
-      "channel": "wiki",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 19,
-      "platforms": 0,
-      "browserPlayable": false,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "steam-upcoming-indie",
-        "steam-upcoming",
         "steam-latest-indie",
         "steam-new"
       ]
