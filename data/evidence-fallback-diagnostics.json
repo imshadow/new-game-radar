@@ -1,95 +1,95 @@
 {
-  "generatedAt": "2026-12-22T03:21:48.446Z",
+  "generatedAt": "2026-12-22T10:50:54.258Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1578,
+  "pendingSeo": 1572,
   "channelCounts": {
-    "pending": 362,
-    "online": 708,
-    "wiki": 508
+    "wiki": 488,
+    "pending": 367,
+    "online": 717
   },
   "fastClassCounts": {
-    "pending:pending": 362,
-    "online:pending": 708,
-    "wiki:pending": 508
+    "wiki:pending": 488,
+    "pending:pending": 367,
+    "online:pending": 717
   },
   "strategicCounts": {
-    "pending:0": 354,
-    "online:1": 306,
+    "wiki:0": 461,
+    "pending:0": 358,
+    "online:1": 313,
+    "wiki:1": 27,
+    "online:0": 399,
     "online:3": 1,
-    "wiki:1": 40,
-    "wiki:0": 468,
-    "online:0": 398,
-    "online:2": 3,
-    "pending:1": 8
+    "online:2": 4,
+    "pending:1": 9
   },
   "topSources": [
     {
       "id": "steam-upcoming",
-      "count": 428
+      "count": 429
     },
     {
       "id": "github-html5-games",
-      "count": 376
+      "count": 377
     },
     {
       "id": "github-game",
-      "count": 376
+      "count": 377
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 317
+      "count": 316
     },
     {
       "id": "itch-new",
-      "count": 300
+      "count": 302
     },
     {
       "id": "itch-new-feed",
-      "count": 299
+      "count": 301
     },
     {
       "id": "itch-newest-web",
-      "count": 297
+      "count": 299
     },
     {
       "id": "trends-rising-7d",
-      "count": 260
+      "count": 266
     },
     {
       "id": "trends-rising-30d",
-      "count": 168
+      "count": 175
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 151
+      "count": 149
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 114
+      "count": 118
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 104
+      "count": 108
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 73
+      "count": 77
     },
     {
       "id": "hn-showhn",
-      "count": 72
-    },
-    {
-      "id": "trends-rising-7d-itch-io",
-      "count": 56
+      "count": 73
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 54
+      "count": 59
+    },
+    {
+      "id": "trends-rising-7d-itch-io",
+      "count": 57
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 46
+      "count": 47
     },
     {
       "id": "press-new",
@@ -101,51 +101,55 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 35
+      "count": 23
     },
     {
       "id": "steam-new",
-      "count": 35
+      "count": 23
     },
     {
       "id": "armorgames-new",
       "count": 22
     },
     {
-      "id": "steam-top-wishlist",
-      "count": 18
-    },
-    {
-      "id": "itch-featured-feed",
-      "count": 10
-    },
-    {
-      "id": "itch-featured",
-      "count": 10
-    },
-    {
       "id": "newgrounds-daily-top",
-      "count": 7
+      "count": 12
     },
     {
       "id": "newgrounds-top",
-      "count": 7
+      "count": 12
+    },
+    {
+      "id": "steam-top-wishlist",
+      "count": 11
+    },
+    {
+      "id": "itch-featured-feed",
+      "count": 11
+    },
+    {
+      "id": "itch-featured",
+      "count": 11
     },
     {
       "id": "itch-new-popular-web",
-      "count": 6
+      "count": 7
     },
     {
       "id": "itch-popular",
-      "count": 6
+      "count": 7
     },
     {
       "id": "steam-popular-new",
-      "count": 6
+      "count": 5
     },
     {
       "id": "steam-feed-topsellers",
       "count": 3
+    },
+    {
+      "id": "crazygames-new",
+      "count": 1
     },
     {
       "id": "newgrounds-latest",
@@ -190,6 +194,24 @@
       ]
     },
     {
+      "name": "Garage Tycoon",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 14,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "crazygames-new"
+      ]
+    },
+    {
       "name": "The Wormchelor: A Dating Show for Worms",
       "channel": "online",
       "fastClass": "pending",
@@ -222,6 +244,24 @@
         "itch-newest-web",
         "itch-new",
         "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "Get to Work, Gnomes! Christmas Factory",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 3,
+      "strategicCount": 1,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-upcoming-indie",
+        "steam-upcoming",
         "itch-new-popular-web",
         "itch-popular"
       ]
@@ -324,6 +364,91 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Swords & Summons",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Parkour",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "PCZone - Build and Sell",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Seblak Rush",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Maya and Rosa Snowball Fun",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 4,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -902,125 +1027,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 4,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Koi Knots",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Far Shore: Seven Replies",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "NIX: The Stolen Moon",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Nuomi's Room — 3D White Cat",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 3,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Santa's Stand",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Crown Blast: Vault Puzzle",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Shape Up! — Slime Gym",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
