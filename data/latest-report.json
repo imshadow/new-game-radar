@@ -1,30 +1,30 @@
 {
-  "scannedAt": "2026-12-23T17:53:00.099Z",
+  "scannedAt": "2026-12-23T22:52:34.499Z",
   "targetMarket": "US_GLOBAL",
   "primaryMarket": "US",
   "referenceMarket": "WORLDWIDE",
-  "totalAdded": 366,
+  "totalAdded": 369,
   "sources": [
     {
       "ok": true,
       "sourceId": "itch-newest-web",
       "sourceName": "itch.io 最新网页游戏",
       "total": 36,
-      "added": 34
+      "added": 36
     },
     {
       "ok": true,
       "sourceId": "itch-new-popular-web",
       "sourceName": "itch.io New & Popular",
       "total": 36,
-      "added": 2
+      "added": 6
     },
     {
       "ok": true,
       "sourceId": "itch-new-feed",
       "sourceName": "itch.io New Feed",
       "total": 36,
-      "added": 35
+      "added": 36
     },
     {
       "ok": true,
@@ -45,7 +45,7 @@
       "sourceId": "steam-popular-new",
       "sourceName": "Steam 热门新发行",
       "total": 50,
-      "added": 30
+      "added": 13
     },
     {
       "ok": true,
@@ -66,7 +66,7 @@
       "sourceId": "newgrounds-latest",
       "sourceName": "Newgrounds 最新通过作品",
       "total": 12,
-      "added": 8
+      "added": 2
     },
     {
       "ok": true,
@@ -87,7 +87,7 @@
       "sourceId": "y8-new",
       "sourceName": "Y8 新游戏",
       "total": 72,
-      "added": 39
+      "added": 42
     },
     {
       "ok": false,
@@ -100,20 +100,21 @@
       "sourceId": "lagged-new",
       "sourceName": "Lagged 新游戏",
       "total": 82,
-      "added": 1
+      "added": 0
     },
     {
-      "ok": false,
+      "ok": true,
       "sourceId": "armorgames-new",
       "sourceName": "Armor Games 首页推荐",
-      "error": "远程站点返回 403"
+      "total": 43,
+      "added": 20
     },
     {
       "ok": true,
       "sourceId": "steam-upcoming-wishlist",
       "sourceName": "Steam 热门即将推出",
       "total": 50,
-      "added": 30
+      "added": 36
     },
     {
       "ok": true,
@@ -126,50 +127,49 @@
       "ok": true,
       "sourceId": "steam-feed-topsellers",
       "sourceName": "Steam 周销量榜 RSS",
-      "total": 8,
-      "added": 0
+      "total": 10,
+      "added": 4
     },
     {
-      "ok": true,
+      "ok": false,
       "sourceId": "alphabetagamer",
       "sourceName": "Alpha Beta Gamer",
-      "total": 30,
-      "added": 0
+      "error": "fetch failed"
     },
     {
       "ok": true,
       "sourceId": "hn-showhn",
       "sourceName": "Hacker News Show HN 游戏",
-      "total": 44,
-      "added": 5
+      "total": 41,
+      "added": 1
     },
     {
       "ok": true,
       "sourceId": "github-html5-games",
       "sourceName": "GitHub 新建 HTML5 游戏仓库",
-      "total": 44,
-      "added": 31
+      "total": 45,
+      "added": 32
     },
     {
       "ok": true,
       "sourceId": "steam-upcoming-indie",
       "sourceName": "Steam 即将推出的独立游戏",
       "total": 50,
-      "added": 49
+      "added": 48
     },
     {
       "ok": true,
       "sourceId": "steam-popular-new-indie",
       "sourceName": "Steam 独立游戏热门新发行",
-      "total": 36,
-      "added": 30
+      "total": 38,
+      "added": 28
     },
     {
       "ok": true,
       "sourceId": "indiegamesplus",
       "sourceName": "IndieGamesPlus",
       "total": 10,
-      "added": 1
+      "added": 0
     },
     {
       "ok": true,
@@ -182,8 +182,8 @@
       "ok": true,
       "sourceId": "trends-rising-7d-itch-io",
       "sourceName": "Trends上涨 7天 · itch io",
-      "total": 9,
-      "added": 1
+      "total": 11,
+      "added": 2
     },
     {
       "ok": true,
@@ -196,48 +196,48 @@
       "ok": true,
       "sourceId": "trends-rising-7d-indie-game",
       "sourceName": "Trends上涨 7天 · indie game",
-      "total": 9,
-      "added": 2
+      "total": 10,
+      "added": 5
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-indie-game",
       "sourceName": "Trends上涨 30天 · indie game",
       "total": 17,
-      "added": 8
+      "added": 4
     },
     {
       "ok": true,
       "sourceId": "trends-rising-7d-horror-game",
       "sourceName": "Trends上涨 7天 · horror game",
-      "total": 12,
-      "added": 7
+      "total": 10,
+      "added": 2
     },
     {
       "ok": true,
       "sourceId": "trends-rising-30d-horror-game",
       "sourceName": "Trends上涨 30天 · horror game",
-      "total": 8,
-      "added": 2
+      "total": 9,
+      "added": 1
     }
   ],
   "seoVerified": 0,
   "seoErrors": 0,
-  "seoBlocked": 5,
+  "seoBlocked": 0,
   "seoFreePath": {
-    "queueSize": 20,
-    "attempted": 5,
+    "queueSize": 0,
+    "attempted": 0,
     "verified": 0,
     "failed": 0,
-    "blocked": 5,
-    "abortedAfter": 5,
-    "skipped": false,
+    "blocked": 0,
+    "abortedAfter": 0,
+    "skipped": true,
     "blockedUntil": "2026-12-23T23:53:29.246Z"
   },
   "fastModelVersion": 3,
-  "fastPassedCount": 211,
-  "fastWatchCount": 455,
-  "fastRejectedCount": 746,
+  "fastPassedCount": 222,
+  "fastWatchCount": 450,
+  "fastRejectedCount": 728,
   "youtubeEnabled": false,
   "youtubeConfigured": false,
   "youtubeVerified": 0,
@@ -249,24 +249,24 @@
   "risingDiscoveryRan": true,
   "seoModelVersion": 5,
   "trendModelVersion": 4,
-  "seoPassedCount": 1193,
-  "trendEligibleCount": 171,
-  "trendPendingCount": 0,
-  "trendValidatedCount": 169,
-  "risingCount": 31,
-  "globalRisingCount": 3,
+  "seoPassedCount": 1181,
+  "trendEligibleCount": 175,
+  "trendPendingCount": 6,
+  "trendValidatedCount": 175,
+  "risingCount": 33,
+  "globalRisingCount": 4,
   "recommendationCounts": {
     "independent": 0,
     "test-now": 0,
-    "page": 4,
-    "watch": 851,
-    "reject": 27,
-    "pending": 2117,
+    "page": 5,
+    "watch": 843,
+    "reject": 28,
+    "pending": 2123,
     "error": 1
   },
   "trendProvider": "google-trends-api",
   "trendProviderCounts": {
-    "google-trends-api": 169
+    "google-trends-api": 175
   },
   "serpApiConfigured": false,
   "serpApiUsage": {
@@ -281,7 +281,7 @@
   },
   "apifyConfigured": false,
   "apifyAccountStatus": {
-    "checkedAt": "2026-12-23T17:52:58.950Z",
+    "checkedAt": "2026-12-23T22:52:33.275Z",
     "configured": false,
     "ok": false,
     "provider": "apify",
@@ -300,8 +300,8 @@
   "seoProvider": "serper-google-search",
   "seoProviderCounts": {
     "serper+autocomplete": 697,
-    "duckduckgo+autocomplete": 37,
-    "evidence-fallback": 698
+    "evidence-fallback": 674,
+    "duckduckgo+autocomplete": 37
   },
   "seoClassificationCounts": {
     "independent": 70,
@@ -354,16 +354,16 @@
   },
   "siteTypeModelVersion": 2,
   "siteTypeCounts": {
-    "online": 1460,
-    "wiki": 1167,
-    "pending": 373
+    "online": 1497,
+    "wiki": 1134,
+    "pending": 369
   },
   "wikiPrelaunchModelVersion": 2,
   "wikiPrelaunchCounts": {
     "priority": 0,
-    "prepare": 6,
+    "prepare": 7,
     "watch": 25,
-    "weak": 1136
+    "weak": 1102
   },
   "serperVerification": {
     "rushMode": true,
@@ -412,7 +412,7 @@
         "quotaStopped": true
       }
     },
-    "ranAt": "2026-12-23T17:57:06.481Z"
+    "ranAt": "2026-12-23T22:56:55.322Z"
   },
   "seoErrorCandidates": 1,
   "serperConfiguredSlots": 3,
@@ -453,50 +453,38 @@
         "lastError": null
       }
     },
-    "updatedAt": "2026-12-23T17:57:06.481Z"
+    "updatedAt": "2026-12-23T22:56:55.321Z"
   },
   "evidenceSeoFallback": {
     "enabled": true,
     "limit": 180,
-    "pendingCount": 1588,
-    "eligibleCount": 20,
-    "queueSize": 20,
-    "verified": 20,
+    "pendingCount": 1600,
+    "eligibleCount": 8,
+    "queueSize": 8,
+    "verified": 8,
     "channelVerified": {
-      "online": 3,
-      "wiki": 17,
+      "online": 0,
+      "wiki": 8,
       "pending": 0
     },
     "fastRecalculated": {
-      "pass": 7,
-      "watch": 4,
-      "weak": 9,
+      "pass": 0,
+      "watch": 1,
+      "weak": 7,
       "reject": 0,
       "pending": 0
     },
     "verifiedNames": [
-      "bioshock",
-      "krillion",
-      "Scawy Game",
-      "Snowdrop Studio",
-      "Santa Clicker",
-      "suzy says",
-      "Runemoor",
-      "Shake",
-      "Ballpark Champions — Japanese Baseball Club Manager",
-      "Witchbrook",
-      "PURE GRIND",
-      "Burn to Orbit",
-      "Trifactor",
-      "Ottocup: Illustrated Street Football",
-      "Beat Bound",
-      "Monster Slider RE",
-      "Deep Blue Haven",
-      "A Little Perspective",
-      "EREBOS",
-      "PenguinIsland"
+      "Banker Milo: Tidy Up the Bank",
+      "Little Re-collector",
+      "Cheating Maze",
+      "Ho Ho Oh No!",
+      "Rafters",
+      "Penguin Pirates",
+      "Boosteroids",
+      "Relocate Motorhomes Simulator"
     ],
-    "ranAt": "2026-12-23T17:57:07.080Z"
+    "ranAt": "2026-12-23T22:56:55.978Z"
   },
   "socialBuzzVerification": {
     "modelVersion": 3,
@@ -518,10 +506,10 @@
       "x": 0,
       "tiktok": 0
     },
-    "ranAt": "2026-12-23T17:57:08.004Z"
+    "ranAt": "2026-12-23T22:56:57.008Z"
   },
   "serpApiAccountStatus": {
-    "checkedAt": "2026-12-23T17:57:08.047Z",
+    "checkedAt": "2026-12-23T22:56:57.052Z",
     "accountApiConsumesSearchCredits": false,
     "configuredKeys": 0,
     "workingKeys": 0,
@@ -578,19 +566,19 @@
     "monthlyLimit": 0,
     "dailyLimit": 0,
     "accounts": {},
-    "updatedAt": "2026-12-23T17:57:08.131Z"
+    "updatedAt": "2026-12-23T22:56:57.167Z"
   },
   "serpApiQuotaFill": {
     "configuredSlots": 0
   },
   "channelOpportunityCounts": {
     "online": {
-      "validated": 290,
-      "rising": 13,
+      "validated": 292,
+      "rising": 15,
       "recommended": 0
     },
     "wiki": {
-      "validated": 77,
+      "validated": 78,
       "rising": 17,
       "recommended": 0
     },
@@ -631,16 +619,16 @@
       "strategic": 0
     },
     "pendingByChannel": {
-      "online": 277,
-      "wiki": 638
+      "online": 278,
+      "wiki": 616
     },
     "pendingByTier": {
-      "strong": 21,
-      "secondary": 352,
-      "strategic": 542
+      "strong": 23,
+      "secondary": 345,
+      "strategic": 526
     },
     "verifiedNames": [],
     "errorNames": [],
-    "ranAt": "2026-12-23T17:57:08.654Z"
+    "ranAt": "2026-12-23T22:56:57.774Z"
   }
 }
