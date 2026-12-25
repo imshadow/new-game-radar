@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-25T02:32:31.685Z",
+  "generatedAt": "2026-12-25T09:34:05.966Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1577,
+  "pendingSeo": 1580,
   "channelCounts": {
-    "wiki": 418,
-    "pending": 366,
-    "online": 793
+    "wiki": 406,
+    "pending": 355,
+    "online": 819
   },
   "fastClassCounts": {
-    "wiki:pending": 418,
-    "pending:pending": 366,
-    "online:pending": 793
+    "wiki:pending": 406,
+    "pending:pending": 355,
+    "online:pending": 819
   },
   "strategicCounts": {
-    "wiki:0": 391,
-    "wiki:1": 27,
-    "pending:0": 357,
-    "online:1": 427,
+    "wiki:0": 371,
+    "wiki:1": 35,
+    "pending:0": 346,
+    "online:1": 436,
     "online:2": 7,
     "online:3": 1,
-    "online:0": 358,
+    "online:0": 375,
     "pending:1": 9
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 425
+      "count": 419
     },
     {
       "id": "itch-new-feed",
-      "count": 424
+      "count": 418
     },
     {
       "id": "itch-newest-web",
-      "count": 421
-    },
-    {
-      "id": "steam-upcoming",
-      "count": 363
+      "count": 415
     },
     {
       "id": "github-html5-games",
-      "count": 339
+      "count": 355
     },
     {
       "id": "github-game",
-      "count": 339
+      "count": 355
+    },
+    {
+      "id": "steam-upcoming",
+      "count": 351
     },
     {
       "id": "trends-rising-7d",
-      "count": 262
+      "count": 257
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 223
+      "count": 208
     },
     {
       "id": "steam-upcoming-wishlist",
@@ -61,35 +61,35 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 169
+      "count": 164
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 112
+      "count": 111
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 108
+      "count": 106
     },
     {
       "id": "hn-showhn",
-      "count": 81
+      "count": 76
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 68
-    },
-    {
-      "id": "trends-rising-30d-horror-game",
-      "count": 59
+      "count": 67
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 59
+      "count": 57
+    },
+    {
+      "id": "trends-rising-30d-horror-game",
+      "count": 56
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 49
+      "count": 48
     },
     {
       "id": "press-new",
@@ -101,11 +101,19 @@
     },
     {
       "id": "steam-latest-indie",
-      "count": 20
+      "count": 28
     },
     {
       "id": "steam-new",
-      "count": 20
+      "count": 28
+    },
+    {
+      "id": "itch-new-popular-web",
+      "count": 25
+    },
+    {
+      "id": "itch-popular",
+      "count": 25
     },
     {
       "id": "armorgames-new",
@@ -114,14 +122,6 @@
     {
       "id": "steam-top-wishlist",
       "count": 12
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 11
-    },
-    {
-      "id": "itch-popular",
-      "count": 11
     },
     {
       "id": "itch-featured-feed",
@@ -137,27 +137,27 @@
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 6
+      "count": 8
     },
     {
       "id": "newgrounds-top",
-      "count": 6
+      "count": 8
     },
     {
       "id": "steam-feed-topsellers",
-      "count": 5
+      "count": 4
     },
     {
       "id": "steam-popular-new-indie",
-      "count": 2
+      "count": 3
     },
     {
       "id": "newgrounds-latest",
-      "count": 2
+      "count": 1
     },
     {
       "id": "newgrounds-new",
-      "count": 2
+      "count": 1
     },
     {
       "id": "poki-new",
@@ -311,24 +311,6 @@
       ]
     },
     {
-      "name": "Drew",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "newgrounds-latest",
-        "newgrounds-new",
-        "github-html5-games",
-        "github-game"
-      ]
-    },
-    {
       "name": "Get to Work, Gnomes! Christmas Factory",
       "channel": "online",
       "fastClass": "pending",
@@ -402,6 +384,23 @@
       ]
     },
     {
+      "name": "Above the Clouds",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 13,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
       "name": "Star Catcher",
       "channel": "online",
       "fastClass": "pending",
@@ -461,6 +460,142 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Infinity Dodge",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Ufefue",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Moto Highway Legends",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Dough and Dash",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "DRAFT",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "brainfartle",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Bonebreak Arena",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Delivery Tycoon: 90-Second Rush",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 7,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -878,173 +1013,48 @@
       ]
     },
     {
-      "name": "The Moon Overslept",
-      "channel": "online",
+      "name": "Drunken Goddess Reflux",
+      "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Hatasız Boyasız",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
       "nameRisk": 0,
       "strategicCount": 1,
-      "sourceCount": 3,
+      "sourceCount": 12,
       "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
+        "steam-upcoming-wishlist",
+        "steam-upcoming",
+        "steam-top-wishlist",
+        "steam-upcoming-indie",
+        "steam-popular-new",
+        "steam-popular-new-indie",
+        "trends-rising-30d-indie-game",
+        "trends-rising-30d",
+        "trends-rising-7d-indie-game",
+        "trends-rising-7d",
+        "trends-rising-7d-itch-io",
+        "steam-feed-topsellers"
       ]
     },
     {
-      "name": "You Were Asleep",
-      "channel": "online",
+      "name": "Scawy Game",
+      "channel": "wiki",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
+      "discoveryScore": 20,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 9,
       "strategicCount": 1,
-      "sourceCount": 3,
+      "sourceCount": 5,
       "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Dead District: Last Stand",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "The yellow house",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Don't Wake Gus",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Останній пілот (Last Pilot)",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Brume Rally",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Corrida da Bicharada - Critter Kart",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "TURN OUT!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
+        "steam-popular-new",
+        "trends-rising-7d-horror-game",
+        "trends-rising-7d",
+        "trends-rising-30d-horror-game",
+        "trends-rising-30d"
       ]
     }
   ]
