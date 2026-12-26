@@ -1,75 +1,75 @@
 {
-  "generatedAt": "2026-12-26T19:44:55.473Z",
+  "generatedAt": "2026-12-26T23:01:39.296Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1546,
+  "pendingSeo": 1551,
   "channelCounts": {
+    "wiki": 413,
     "pending": 358,
-    "online": 779,
-    "wiki": 409
+    "online": 780
   },
   "fastClassCounts": {
+    "wiki:pending": 413,
     "pending:pending": 358,
-    "online:pending": 779,
-    "wiki:pending": 409
+    "online:pending": 780
   },
   "strategicCounts": {
+    "wiki:0": 406,
+    "wiki:1": 7,
     "pending:0": 350,
-    "online:1": 445,
+    "online:1": 450,
+    "online:2": 8,
     "online:3": 1,
-    "wiki:0": 404,
-    "online:2": 6,
-    "online:0": 327,
-    "wiki:1": 5,
+    "online:0": 321,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 440
+      "count": 446
     },
     {
       "id": "itch-new-feed",
-      "count": 439
+      "count": 445
     },
     {
       "id": "itch-newest-web",
-      "count": 436
+      "count": 442
     },
     {
       "id": "steam-upcoming",
-      "count": 368
+      "count": 371
     },
     {
       "id": "github-html5-games",
-      "count": 307
+      "count": 301
     },
     {
       "id": "github-game",
-      "count": 307
+      "count": 301
     },
     {
       "id": "trends-rising-7d",
-      "count": 252
+      "count": 257
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 208
+      "count": 211
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 200
+      "count": 201
     },
     {
       "id": "trends-rising-30d",
-      "count": 158
+      "count": 163
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 107
+      "count": 109
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 105
+      "count": 108
     },
     {
       "id": "hn-showhn",
@@ -77,19 +77,19 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 64
+      "count": 67
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 55
+      "count": 57
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 54
+      "count": 56
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 45
+      "count": 46
     },
     {
       "id": "press-new",
@@ -105,15 +105,15 @@
     },
     {
       "id": "steam-top-wishlist",
-      "count": 14
+      "count": 17
     },
     {
       "id": "itch-new-popular-web",
-      "count": 10
+      "count": 11
     },
     {
       "id": "itch-popular",
-      "count": 10
+      "count": 11
     },
     {
       "id": "itch-featured-feed",
@@ -133,11 +133,23 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 4
+      "count": 6
     },
     {
       "id": "steam-feed-topsellers",
+      "count": 3
+    },
+    {
+      "id": "steam-popular-new-indie",
       "count": 2
+    },
+    {
+      "id": "lagged-new",
+      "count": 2
+    },
+    {
+      "id": "y8-new",
+      "count": 1
     },
     {
       "id": "steam-latest-indie",
@@ -160,15 +172,7 @@
       "count": 1
     },
     {
-      "id": "lagged-new",
-      "count": 1
-    },
-    {
       "id": "indiegamesplus",
-      "count": 1
-    },
-    {
-      "id": "steam-popular-new-indie",
       "count": 1
     }
   ],
@@ -191,6 +195,45 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Jelly Funny Celebrity",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "y8-new",
+        "lagged-new"
+      ]
+    },
+    {
+      "name": "Trauma lab",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 9,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "trends-rising-7d-itch-io",
+        "trends-rising-7d",
+        "trends-rising-30d-itch-io",
+        "trends-rising-30d"
       ]
     },
     {
@@ -434,6 +477,108 @@
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 11,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Junkyard Survivors",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Grandma's Rules",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "WONDER TALE KINGDOMS: LANTERN OF LIGHT",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 3,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "A Knight's Trail",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "One Sky",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Evolution Island: Revisited",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
@@ -896,142 +1041,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 12,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "My Neighbor Is Suspicious",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "VOID HAUL",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "La Baubs & The Trampoline",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Punchbag King",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Emberfall Vale",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Honey Harvest",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Cubedig",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Commander Cuttle",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
