@@ -1,79 +1,79 @@
 {
-  "generatedAt": "2026-12-26T09:06:00.872Z",
+  "generatedAt": "2026-12-26T15:43:06.641Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1553,
+  "pendingSeo": 1558,
   "channelCounts": {
     "wiki": 418,
-    "pending": 360,
-    "online": 775
+    "pending": 356,
+    "online": 784
   },
   "fastClassCounts": {
     "wiki:pending": 418,
-    "pending:pending": 360,
-    "online:pending": 775
+    "pending:pending": 356,
+    "online:pending": 784
   },
   "strategicCounts": {
-    "wiki:0": 409,
-    "wiki:1": 9,
-    "pending:0": 352,
-    "online:1": 463,
-    "online:2": 7,
+    "wiki:0": 405,
+    "wiki:1": 13,
+    "pending:0": 348,
+    "online:1": 455,
+    "online:2": 8,
     "online:3": 1,
-    "online:0": 304,
+    "online:0": 320,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 457
+      "count": 438
     },
     {
       "id": "itch-new-feed",
-      "count": 456
+      "count": 437
     },
     {
       "id": "itch-newest-web",
-      "count": 453
+      "count": 434
     },
     {
       "id": "steam-upcoming",
-      "count": 375
+      "count": 376
     },
     {
       "id": "github-html5-games",
-      "count": 285
+      "count": 300
     },
     {
       "id": "github-game",
-      "count": 285
+      "count": 300
     },
     {
       "id": "trends-rising-7d",
-      "count": 260
+      "count": 256
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 214
+      "count": 212
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 204
+      "count": 206
     },
     {
       "id": "trends-rising-30d",
-      "count": 164
+      "count": 161
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 111
+      "count": 109
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 108
+      "count": 107
     },
     {
       "id": "hn-showhn",
-      "count": 78
+      "count": 79
     },
     {
       "id": "trends-rising-30d-indie-game",
@@ -81,47 +81,39 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 58
-    },
-    {
-      "id": "trends-rising-30d-horror-game",
       "count": 57
     },
     {
+      "id": "trends-rising-30d-horror-game",
+      "count": 55
+    },
+    {
       "id": "trends-rising-30d-itch-io",
-      "count": 46
+      "count": 45
     },
     {
       "id": "press-new",
-      "count": 37
+      "count": 36
     },
     {
       "id": "alphabetagamer",
       "count": 35
     },
     {
+      "id": "itch-new-popular-web",
+      "count": 24
+    },
+    {
+      "id": "itch-popular",
+      "count": 24
+    },
+    {
       "id": "armorgames-new",
-      "count": 19
+      "count": 20
     },
     {
       "id": "steam-top-wishlist",
       "count": 17
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 11
-    },
-    {
-      "id": "itch-popular",
-      "count": 11
-    },
-    {
-      "id": "newgrounds-daily-top",
-      "count": 11
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 11
     },
     {
       "id": "itch-featured-feed",
@@ -132,16 +124,24 @@
       "count": 10
     },
     {
-      "id": "steam-popular-new",
-      "count": 6
+      "id": "newgrounds-daily-top",
+      "count": 9
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 9
     },
     {
       "id": "steam-latest-indie",
-      "count": 4
+      "count": 7
     },
     {
       "id": "steam-new",
-      "count": 4
+      "count": 7
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 6
     },
     {
       "id": "steam-feed-topsellers",
@@ -152,8 +152,12 @@
       "count": 2
     },
     {
-      "id": "indiegamesplus",
+      "id": "lagged-new",
       "count": 2
+    },
+    {
+      "id": "crazygames-new",
+      "count": 1
     },
     {
       "id": "newgrounds-latest",
@@ -168,7 +172,7 @@
       "count": 1
     },
     {
-      "id": "lagged-new",
+      "id": "indiegamesplus",
       "count": 1
     }
   ],
@@ -191,6 +195,22 @@
         "itch-featured",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "Splinter Kick",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 12,
+      "platforms": 2,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 2,
+      "sourceIds": [
+        "crazygames-new",
+        "lagged-new"
       ]
     },
     {
@@ -422,7 +442,7 @@
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 13,
+      "discoveryScore": 11,
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
@@ -732,23 +752,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "That's Not a Word!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 4,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
