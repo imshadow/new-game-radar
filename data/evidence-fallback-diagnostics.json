@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-26T23:01:39.296Z",
+  "generatedAt": "2026-12-27T02:33:33.330Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1551,
+  "pendingSeo": 1545,
   "channelCounts": {
-    "wiki": 413,
-    "pending": 358,
-    "online": 780
+    "pending": 362,
+    "online": 773,
+    "wiki": 410
   },
   "fastClassCounts": {
-    "wiki:pending": 413,
-    "pending:pending": 358,
-    "online:pending": 780
+    "pending:pending": 362,
+    "online:pending": 773,
+    "wiki:pending": 410
   },
   "strategicCounts": {
-    "wiki:0": 406,
-    "wiki:1": 7,
-    "pending:0": 350,
-    "online:1": 450,
-    "online:2": 8,
+    "pending:0": 354,
+    "online:1": 461,
     "online:3": 1,
-    "online:0": 321,
+    "wiki:0": 404,
+    "wiki:1": 6,
+    "online:2": 7,
+    "online:0": 304,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 446
+      "count": 456
     },
     {
       "id": "itch-new-feed",
-      "count": 445
+      "count": 455
     },
     {
       "id": "itch-newest-web",
-      "count": 442
+      "count": 452
     },
     {
       "id": "steam-upcoming",
-      "count": 371
+      "count": 369
     },
     {
       "id": "github-html5-games",
-      "count": 301
+      "count": 284
     },
     {
       "id": "github-game",
-      "count": 301
+      "count": 284
     },
     {
       "id": "trends-rising-7d",
-      "count": 257
+      "count": 256
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 211
+      "count": 209
     },
     {
       "id": "steam-upcoming-indie",
@@ -61,35 +61,35 @@
     },
     {
       "id": "trends-rising-30d",
-      "count": 163
+      "count": 158
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 109
-    },
-    {
-      "id": "trends-rising-7d-indie-game",
       "count": 108
     },
     {
+      "id": "trends-rising-7d-indie-game",
+      "count": 107
+    },
+    {
       "id": "hn-showhn",
-      "count": 79
+      "count": 80
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 67
+      "count": 64
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 57
-    },
-    {
-      "id": "trends-rising-30d-horror-game",
       "count": 56
     },
     {
+      "id": "trends-rising-30d-horror-game",
+      "count": 54
+    },
+    {
       "id": "trends-rising-30d-itch-io",
-      "count": 46
+      "count": 45
     },
     {
       "id": "press-new",
@@ -105,15 +105,15 @@
     },
     {
       "id": "steam-top-wishlist",
-      "count": 17
+      "count": 14
     },
     {
       "id": "itch-new-popular-web",
-      "count": 11
+      "count": 10
     },
     {
       "id": "itch-popular",
-      "count": 11
+      "count": 10
     },
     {
       "id": "itch-featured-feed",
@@ -133,14 +133,14 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 6
+      "count": 4
     },
     {
-      "id": "steam-feed-topsellers",
-      "count": 3
+      "id": "steam-latest-indie",
+      "count": 2
     },
     {
-      "id": "steam-popular-new-indie",
+      "id": "steam-new",
       "count": 2
     },
     {
@@ -148,15 +148,11 @@
       "count": 2
     },
     {
+      "id": "steam-feed-topsellers",
+      "count": 2
+    },
+    {
       "id": "y8-new",
-      "count": 1
-    },
-    {
-      "id": "steam-latest-indie",
-      "count": 1
-    },
-    {
-      "id": "steam-new",
       "count": 1
     },
     {
@@ -173,6 +169,10 @@
     },
     {
       "id": "indiegamesplus",
+      "count": 1
+    },
+    {
+      "id": "steam-popular-new-indie",
       "count": 1
     }
   ],
@@ -198,42 +198,19 @@
       ]
     },
     {
-      "name": "Jelly Funny Celebrity",
+      "name": "Christmas Village Rescue",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
       "discoveryScore": 12,
       "platforms": 2,
       "browserPlayable": true,
-      "nameRisk": 6,
+      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 2,
       "sourceIds": [
         "y8-new",
         "lagged-new"
-      ]
-    },
-    {
-      "name": "Trauma lab",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 9,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular",
-        "trends-rising-7d-itch-io",
-        "trends-rising-7d",
-        "trends-rising-30d-itch-io",
-        "trends-rising-30d"
       ]
     },
     {
@@ -328,6 +305,25 @@
         "itch-new-feed",
         "itch-new-popular-web",
         "itch-popular"
+      ]
+    },
+    {
+      "name": "block puzzle torture",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 20,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 12,
+      "strategicCount": 1,
+      "sourceCount": 5,
+      "sourceIds": [
+        "trends-rising-7d-horror-game",
+        "trends-rising-7d",
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
       ]
     },
     {
@@ -480,6 +476,159 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Numbers for Bucharest",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Cat Bunsik Foodtruck Tycoon",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "One Pixel: Dive",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Squish da Emergência",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Rally Survivors",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "World Tree Roots",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Ppokki Ppokki",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Slime Quest",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "🟠 Avalanche of Grudge",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -888,159 +1037,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Müjde Canlı ile Ballı Biberli",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Kettle Lake",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Unemployment Tower",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "NightCourier",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Chenilles",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Dig Glug 挖水啦",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Lantern Current",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "袋詰めスピード / Bagging Speed",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Block Blast Puzzle",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 12,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
