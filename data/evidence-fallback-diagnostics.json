@@ -1,66 +1,67 @@
 {
-  "generatedAt": "2026-12-28T01:03:59.389Z",
+  "generatedAt": "2026-12-28T08:03:54.010Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1561,
+  "pendingSeo": 1559,
   "channelCounts": {
-    "wiki": 406,
-    "pending": 355,
-    "online": 800
+    "wiki": 422,
+    "pending": 360,
+    "online": 777
   },
   "fastClassCounts": {
-    "wiki:pending": 406,
-    "pending:pending": 355,
-    "online:pending": 800
+    "wiki:pending": 422,
+    "pending:pending": 360,
+    "online:pending": 777
   },
   "strategicCounts": {
-    "wiki:0": 397,
-    "wiki:1": 9,
-    "pending:0": 347,
-    "online:1": 491,
+    "wiki:0": 407,
+    "wiki:1": 14,
+    "pending:0": 352,
+    "online:1": 495,
     "online:2": 6,
-    "online:0": 303,
+    "wiki:2": 1,
+    "online:0": 276,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 484
+      "count": 489
     },
     {
       "id": "itch-new-feed",
-      "count": 484
+      "count": 489
     },
     {
       "id": "itch-newest-web",
-      "count": 480
+      "count": 485
     },
     {
       "id": "steam-upcoming",
-      "count": 365
-    },
-    {
-      "id": "github-html5-games",
-      "count": 283
-    },
-    {
-      "id": "github-game",
-      "count": 283
+      "count": 383
     },
     {
       "id": "trends-rising-7d",
-      "count": 255
+      "count": 258
+    },
+    {
+      "id": "github-html5-games",
+      "count": 257
+    },
+    {
+      "id": "github-game",
+      "count": 257
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 222
+      "count": 236
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 191
+      "count": 204
     },
     {
       "id": "trends-rising-30d",
-      "count": 161
+      "count": 162
     },
     {
       "id": "trends-rising-7d-indie-game",
@@ -72,23 +73,23 @@
     },
     {
       "id": "hn-showhn",
-      "count": 79
+      "count": 81
     },
     {
       "id": "trends-rising-30d-indie-game",
       "count": 66
     },
     {
+      "id": "trends-rising-7d-itch-io",
+      "count": 59
+    },
+    {
       "id": "trends-rising-30d-horror-game",
       "count": 56
     },
     {
-      "id": "trends-rising-7d-itch-io",
-      "count": 56
-    },
-    {
       "id": "trends-rising-30d-itch-io",
-      "count": 45
+      "count": 46
     },
     {
       "id": "press-new",
@@ -100,19 +101,27 @@
     },
     {
       "id": "armorgames-new",
-      "count": 20
+      "count": 19
     },
     {
       "id": "steam-top-wishlist",
       "count": 17
     },
     {
-      "id": "newgrounds-daily-top",
+      "id": "steam-latest-indie",
       "count": 11
     },
     {
-      "id": "newgrounds-top",
+      "id": "steam-new",
       "count": 11
+    },
+    {
+      "id": "newgrounds-daily-top",
+      "count": 10
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 10
     },
     {
       "id": "itch-featured-feed",
@@ -132,7 +141,7 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 7
+      "count": 5
     },
     {
       "id": "steam-feed-topsellers",
@@ -140,14 +149,6 @@
     },
     {
       "id": "steam-popular-new-indie",
-      "count": 2
-    },
-    {
-      "id": "steam-latest-indie",
-      "count": 2
-    },
-    {
-      "id": "steam-new",
       "count": 2
     },
     {
@@ -271,6 +272,24 @@
       ]
     },
     {
+      "name": "Frutiger Sportsplex",
+      "channel": "wiki",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 17,
+      "platforms": 0,
+      "browserPlayable": false,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 4,
+      "sourceIds": [
+        "steam-popular-new",
+        "steam-latest-indie",
+        "steam-new",
+        "steam-popular-new-indie"
+      ]
+    },
+    {
       "name": "Get to Work, Gnomes! Christmas Factory",
       "channel": "online",
       "fastClass": "pending",
@@ -385,6 +404,108 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Same Answer? 5 free secrets",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 4,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "LIVE FROM THE PIT / 落下配信",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "NEON SMASH",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Tidal cube",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "2027 Fortune",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "X-Hunter",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -905,125 +1026,6 @@
     },
     {
       "name": "Sminter C",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Backyard Brawl",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Numbers for Bucharest",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Cat Bunsik Foodtruck Tycoon",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "One Pixel: Dive",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Squish da Emergência",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Rally Survivors",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "World Tree Roots",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
