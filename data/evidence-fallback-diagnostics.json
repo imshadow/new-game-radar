@@ -1,74 +1,74 @@
 {
-  "generatedAt": "2026-12-27T21:03:30.301Z",
+  "generatedAt": "2026-12-28T01:03:59.389Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1557,
+  "pendingSeo": 1561,
   "channelCounts": {
+    "wiki": 406,
     "pending": 355,
-    "online": 803,
-    "wiki": 399
+    "online": 800
   },
   "fastClassCounts": {
+    "wiki:pending": 406,
     "pending:pending": 355,
-    "online:pending": 803,
-    "wiki:pending": 399
+    "online:pending": 800
   },
   "strategicCounts": {
+    "wiki:0": 397,
+    "wiki:1": 9,
     "pending:0": 347,
-    "online:1": 493,
-    "wiki:0": 393,
-    "online:0": 304,
+    "online:1": 491,
     "online:2": 6,
-    "wiki:1": 6,
+    "online:0": 303,
     "pending:1": 8
   },
   "topSources": [
     {
-      "id": "itch-new-feed",
-      "count": 478
+      "id": "itch-new",
+      "count": 484
     },
     {
-      "id": "itch-new",
-      "count": 478
+      "id": "itch-new-feed",
+      "count": 484
     },
     {
       "id": "itch-newest-web",
-      "count": 474
+      "count": 480
     },
     {
       "id": "steam-upcoming",
-      "count": 359
+      "count": 365
     },
     {
       "id": "github-html5-games",
-      "count": 284
+      "count": 283
     },
     {
       "id": "github-game",
-      "count": 284
+      "count": 283
     },
     {
       "id": "trends-rising-7d",
-      "count": 250
+      "count": 255
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 210
+      "count": 222
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 190
+      "count": 191
     },
     {
       "id": "trends-rising-30d",
-      "count": 153
-    },
-    {
-      "id": "trends-rising-7d-horror-game",
-      "count": 105
+      "count": 161
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 105
+      "count": 108
+    },
+    {
+      "id": "trends-rising-7d-horror-game",
+      "count": 107
     },
     {
       "id": "hn-showhn",
@@ -76,19 +76,19 @@
     },
     {
       "id": "trends-rising-30d-indie-game",
-      "count": 63
-    },
-    {
-      "id": "trends-rising-7d-itch-io",
-      "count": 54
+      "count": 66
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 52
+      "count": 56
+    },
+    {
+      "id": "trends-rising-7d-itch-io",
+      "count": 56
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 43
+      "count": 45
     },
     {
       "id": "press-new",
@@ -104,23 +104,15 @@
     },
     {
       "id": "steam-top-wishlist",
-      "count": 14
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 13
-    },
-    {
-      "id": "itch-popular",
-      "count": 13
+      "count": 17
     },
     {
       "id": "newgrounds-daily-top",
-      "count": 12
+      "count": 11
     },
     {
       "id": "newgrounds-top",
-      "count": 12
+      "count": 11
     },
     {
       "id": "itch-featured-feed",
@@ -131,28 +123,32 @@
       "count": 9
     },
     {
-      "id": "steam-popular-new",
-      "count": 5
+      "id": "itch-new-popular-web",
+      "count": 8
     },
     {
-      "id": "lagged-new",
-      "count": 2
+      "id": "itch-popular",
+      "count": 8
+    },
+    {
+      "id": "steam-popular-new",
+      "count": 7
     },
     {
       "id": "steam-feed-topsellers",
+      "count": 3
+    },
+    {
+      "id": "steam-popular-new-indie",
       "count": 2
     },
     {
-      "id": "y8-new",
-      "count": 1
-    },
-    {
       "id": "steam-latest-indie",
-      "count": 1
+      "count": 2
     },
     {
       "id": "steam-new",
-      "count": 1
+      "count": 2
     },
     {
       "id": "newgrounds-latest",
@@ -167,29 +163,36 @@
       "count": 1
     },
     {
-      "id": "indiegamesplus",
+      "id": "lagged-new",
       "count": 1
     },
     {
-      "id": "steam-popular-new-indie",
+      "id": "indiegamesplus",
       "count": 1
     }
   ],
   "samples": [
     {
-      "name": "K-Pop Hunters Christmas Party",
+      "name": "Trauma lab",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
-      "discoveryScore": 12,
-      "platforms": 2,
+      "discoveryScore": 20,
+      "platforms": 1,
       "browserPlayable": true,
-      "nameRisk": 4,
+      "nameRisk": 0,
       "strategicCount": 2,
-      "sourceCount": 2,
+      "sourceCount": 9,
       "sourceIds": [
-        "y8-new",
-        "lagged-new"
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular",
+        "trends-rising-7d-itch-io",
+        "trends-rising-7d",
+        "trends-rising-30d-itch-io",
+        "trends-rising-30d"
       ]
     },
     {
@@ -382,6 +385,108 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Lift Club 3D",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Stop the Cat-stellation!",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Stack Tower: Neon Rush",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "The Missing Marmalade",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Crococumber: Virus Reboot",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 8,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Shymkent Voxel Stories",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -926,108 +1031,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Ppokki Ppokki",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Slime Quest",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "🟠 Avalanche of Grudge",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 6,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Junkyard Survivors",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Grandma's Rules",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "WONDER TALE KINGDOMS: LANTERN OF LIGHT",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 3,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
