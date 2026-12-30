@@ -1,74 +1,74 @@
 {
-  "generatedAt": "2026-12-30T03:48:37.608Z",
+  "generatedAt": "2026-12-30T11:17:12.649Z",
   "totalCandidates": 3000,
-  "pendingSeo": 1531,
+  "pendingSeo": 1529,
   "channelCounts": {
-    "wiki": 382,
-    "pending": 360,
-    "online": 789
+    "wiki": 399,
+    "pending": 366,
+    "online": 764
   },
   "fastClassCounts": {
-    "wiki:pending": 382,
-    "pending:pending": 360,
-    "online:pending": 789
+    "wiki:pending": 399,
+    "pending:pending": 366,
+    "online:pending": 764
   },
   "strategicCounts": {
-    "wiki:1": 11,
-    "pending:0": 352,
-    "online:1": 609,
+    "wiki:1": 19,
+    "pending:0": 358,
+    "online:1": 605,
     "online:2": 6,
-    "wiki:0": 371,
-    "online:0": 174,
+    "wiki:0": 380,
+    "online:0": 153,
     "pending:1": 8
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 594
+      "count": 598
     },
     {
       "id": "itch-new-feed",
-      "count": 594
+      "count": 598
     },
     {
       "id": "itch-newest-web",
-      "count": 590
+      "count": 594
     },
     {
       "id": "steam-upcoming",
-      "count": 340
+      "count": 357
     },
     {
       "id": "trends-rising-7d",
-      "count": 265
+      "count": 271
     },
     {
       "id": "steam-upcoming-wishlist",
-      "count": 249
+      "count": 263
     },
     {
       "id": "trends-rising-30d",
-      "count": 165
-    },
-    {
-      "id": "github-html5-games",
-      "count": 156
-    },
-    {
-      "id": "github-game",
-      "count": 156
+      "count": 166
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 147
+      "count": 156
+    },
+    {
+      "id": "github-html5-games",
+      "count": 141
+    },
+    {
+      "id": "github-game",
+      "count": 141
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 110
+      "count": 112
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 105
+      "count": 108
     },
     {
       "id": "hn-showhn",
@@ -80,7 +80,7 @@
     },
     {
       "id": "trends-rising-7d-itch-io",
-      "count": 65
+      "count": 66
     },
     {
       "id": "trends-rising-30d-horror-game",
@@ -88,31 +88,47 @@
     },
     {
       "id": "trends-rising-30d-itch-io",
-      "count": 48
+      "count": 49
     },
     {
       "id": "press-new",
-      "count": 34
+      "count": 35
     },
     {
       "id": "alphabetagamer",
-      "count": 33
-    },
-    {
-      "id": "itch-new-popular-web",
-      "count": 19
-    },
-    {
-      "id": "itch-popular",
-      "count": 19
-    },
-    {
-      "id": "armorgames-new",
-      "count": 19
+      "count": 34
     },
     {
       "id": "steam-top-wishlist",
       "count": 15
+    },
+    {
+      "id": "armorgames-new",
+      "count": 13
+    },
+    {
+      "id": "steam-latest-indie",
+      "count": 12
+    },
+    {
+      "id": "steam-new",
+      "count": 12
+    },
+    {
+      "id": "newgrounds-daily-top",
+      "count": 10
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 10
+    },
+    {
+      "id": "itch-new-popular-web",
+      "count": 9
+    },
+    {
+      "id": "itch-popular",
+      "count": 9
     },
     {
       "id": "itch-featured-feed",
@@ -124,27 +140,11 @@
     },
     {
       "id": "steam-popular-new",
-      "count": 8
-    },
-    {
-      "id": "newgrounds-daily-top",
-      "count": 8
-    },
-    {
-      "id": "newgrounds-top",
-      "count": 8
+      "count": 7
     },
     {
       "id": "steam-feed-topsellers",
-      "count": 6
-    },
-    {
-      "id": "steam-latest-indie",
-      "count": 3
-    },
-    {
-      "id": "steam-new",
-      "count": 3
+      "count": 5
     },
     {
       "id": "steam-popular-new-indie",
@@ -447,6 +447,91 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Hatch in Ten",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Riad 10",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 9,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "10-SECOND HEIST",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 6,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Amber Dome",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "WOODCOCK CROSSING ヤマシギ横断",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -950,91 +1035,6 @@
     },
     {
       "name": "Duck, Duck, Jibe",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Addo sta? O presep ediscion",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "SoftMerge 2048",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 9,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Roy & Mark: The Dark Lighthouse",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 4,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Dead Man's Trio DEMO",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Run...Run...RUN!!!",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
