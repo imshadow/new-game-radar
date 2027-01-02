@@ -1,42 +1,43 @@
 {
-  "generatedAt": "2027-01-02T03:27:31.196Z",
+  "generatedAt": "2027-01-02T10:51:33.215Z",
   "totalCandidates": 3000,
   "pendingSeo": 1581,
   "channelCounts": {
-    "wiki": 533,
-    "online": 704,
-    "pending": 344
+    "wiki": 527,
+    "pending": 354,
+    "online": 700
   },
   "fastClassCounts": {
-    "wiki:pending": 533,
-    "online:pending": 704,
-    "pending:pending": 344
+    "wiki:pending": 527,
+    "pending:pending": 354,
+    "online:pending": 700
   },
   "strategicCounts": {
-    "wiki:0": 527,
+    "wiki:0": 521,
+    "pending:0": 346,
+    "online:0": 88,
     "wiki:1": 5,
-    "online:1": 603,
-    "pending:0": 344,
-    "online:0": 94,
+    "online:1": 604,
     "wiki:2": 1,
-    "online:2": 7
+    "online:2": 8,
+    "pending:1": 8
   },
   "topSources": [
     {
       "id": "itch-new",
-      "count": 606
-    },
-    {
-      "id": "itch-new-feed",
       "count": 605
     },
     {
+      "id": "itch-new-feed",
+      "count": 604
+    },
+    {
       "id": "itch-newest-web",
-      "count": 603
+      "count": 602
     },
     {
       "id": "steam-upcoming",
-      "count": 524
+      "count": 521
     },
     {
       "id": "steam-upcoming-wishlist",
@@ -44,47 +45,47 @@
     },
     {
       "id": "trends-rising-7d",
-      "count": 255
+      "count": 256
     },
     {
       "id": "steam-upcoming-indie",
-      "count": 251
+      "count": 248
     },
     {
       "id": "trends-rising-30d",
-      "count": 167
+      "count": 170
     },
     {
       "id": "trends-rising-7d-indie-game",
-      "count": 102
+      "count": 103
     },
     {
       "id": "trends-rising-7d-horror-game",
-      "count": 102
+      "count": 103
     },
     {
       "id": "github-html5-games",
-      "count": 95
+      "count": 80
     },
     {
       "id": "github-game",
-      "count": 95
+      "count": 80
     },
     {
       "id": "hn-showhn",
       "count": 75
     },
     {
-      "id": "trends-rising-7d-itch-io",
+      "id": "trends-rising-30d-indie-game",
       "count": 66
     },
     {
-      "id": "trends-rising-30d-indie-game",
-      "count": 64
+      "id": "trends-rising-7d-itch-io",
+      "count": 65
     },
     {
       "id": "trends-rising-30d-horror-game",
-      "count": 63
+      "count": 64
     },
     {
       "id": "trends-rising-30d-itch-io",
@@ -103,12 +104,16 @@
       "count": 11
     },
     {
-      "id": "alphabetagamer",
-      "count": 8
+      "id": "itch-featured-feed",
+      "count": 9
     },
     {
-      "id": "press-new",
-      "count": 8
+      "id": "itch-featured",
+      "count": 9
+    },
+    {
+      "id": "armorgames-new",
+      "count": 9
     },
     {
       "id": "steam-latest-indie",
@@ -119,19 +124,27 @@
       "count": 6
     },
     {
+      "id": "alphabetagamer",
+      "count": 5
+    },
+    {
+      "id": "press-new",
+      "count": 5
+    },
+    {
+      "id": "newgrounds-daily-top",
+      "count": 4
+    },
+    {
+      "id": "newgrounds-top",
+      "count": 4
+    },
+    {
       "id": "steam-popular-new",
       "count": 2
     },
     {
       "id": "steam-popular-new-indie",
-      "count": 1
-    },
-    {
-      "id": "itch-featured-feed",
-      "count": 1
-    },
-    {
-      "id": "itch-featured",
       "count": 1
     },
     {
@@ -145,26 +158,7 @@
   ],
   "samples": [
     {
-      "name": "WOODCOCK CROSSING ヤマシギ横断",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 17,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 2,
-      "sourceCount": 5,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed",
-        "itch-new-popular-web",
-        "itch-popular"
-      ]
-    },
-    {
-      "name": "ショベル職人 (Shovel Shokunin)",
+      "name": "Titan Crest",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
@@ -191,6 +185,44 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "WOODCOCK CROSSING ヤマシギ横断",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
+      "strategicCount": 2,
+      "sourceCount": 5,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed",
+        "itch-new-popular-web",
+        "itch-popular"
+      ]
+    },
+    {
+      "name": "ショベル職人 (Shovel Shokunin)",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 15,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 0,
       "strategicCount": 2,
       "sourceCount": 5,
       "sourceIds": [
@@ -321,24 +353,6 @@
         "steam-popular-new",
         "steam-popular-new-indie",
         "trends-rising-7d-indie-game",
-        "trends-rising-7d"
-      ]
-    },
-    {
-      "name": "Slice That Fish!",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 20,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
-      "strategicCount": 1,
-      "sourceCount": 4,
-      "sourceIds": [
-        "itch-new-popular-web",
-        "itch-popular",
-        "trends-rising-7d-itch-io",
         "trends-rising-7d"
       ]
     },
@@ -560,23 +574,6 @@
       "platforms": 1,
       "browserPlayable": true,
       "nameRisk": 5,
-      "strategicCount": 1,
-      "sourceCount": 3,
-      "sourceIds": [
-        "itch-newest-web",
-        "itch-new",
-        "itch-new-feed"
-      ]
-    },
-    {
-      "name": "Titan Crest",
-      "channel": "online",
-      "fastClass": "pending",
-      "fastScore": 0,
-      "discoveryScore": 10,
-      "platforms": 1,
-      "browserPlayable": true,
-      "nameRisk": 0,
       "strategicCount": 1,
       "sourceCount": 3,
       "sourceIds": [
@@ -1012,6 +1009,23 @@
     },
     {
       "name": "Vesperglass",
+      "channel": "online",
+      "fastClass": "pending",
+      "fastScore": 0,
+      "discoveryScore": 10,
+      "platforms": 1,
+      "browserPlayable": true,
+      "nameRisk": 5,
+      "strategicCount": 1,
+      "sourceCount": 3,
+      "sourceIds": [
+        "itch-newest-web",
+        "itch-new",
+        "itch-new-feed"
+      ]
+    },
+    {
+      "name": "Lanternwake",
       "channel": "online",
       "fastClass": "pending",
       "fastScore": 0,
